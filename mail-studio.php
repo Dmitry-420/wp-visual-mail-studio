@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Почтовая студия — воронки WordPress
- * Version: 1.6.1
+ * Version: 1.6.2
  * Description: Сценарии и письма через wp_mail с визуальным редактором.
  * Requires PHP: 7.4
  * Requires at least: 6.2
@@ -16,11 +16,11 @@ final class MSF_Studio {
  static function logline($flow,$job,$stage,$detail,$order=0){global $wpdb;$wpdb->insert($wpdb->prefix.'msf_trace',['ts'=>time(),'flow_id'=>(int)$flow,'job_id'=>(int)$job,'order_id'=>(int)$order,'stage'=>$stage,'detail'=>wp_html_excerpt(sanitize_text_field($detail),420,'…')]);}
  static function schedule(){if(!wp_next_scheduled(self::TICK)){ $r=wp_schedule_event(time(),'msf_min',self::TICK,[],true);if(is_wp_error($r))update_option('msf_sched_error',$r->get_error_code(),false);else delete_option('msf_sched_error');}}
  static function init(){
- add_action('init',function(){if(get_option('msf_schema')!=='1.6.1')self::install();else self::schedule();},5);
+ add_action('init',function(){if(get_option('msf_schema')!=='1.6.2')self::install();else self::schedule();},5);
  add_action('init',function(){register_post_type(self::TYPE,['public'=>false,'show_ui'=>false,'supports'=>['title']]);});
  add_filter('cron_schedules',function($s){$s['msf_min']=['interval'=>60,'display'=>'Почтовая студия'];return $s;});
  add_action(self::TICK,[__CLASS__,'work']);add_action('rest_api_init',[__CLASS__,'routes']);
- add_action('admin_menu',function(){$h=add_menu_page('Почтовая студия','Почтовая студия','manage_options','msf',function(){echo '<div class="wrap" id="msf-root">Загрузка…</div>';});if(!$h)return;add_action('load-'.$h,function(){add_action('admin_enqueue_scripts',function(){wp_enqueue_media();wp_enqueue_style('msf',plugins_url('assets/app.css',__FILE__),[],'1.6.1');wp_enqueue_script('msf',plugins_url('assets/app.js',__FILE__),[],'1.6.1',true);wp_localize_script('msf','MSF',['url'=>rest_url(self::API.'/'),'nonce'=>wp_create_nonce('wp_rest'),'timezone'=>wp_timezone_string(),'images'=>plugins_url('assets/templates/',__FILE__),'home'=>home_url('/'),'site'=>get_bloginfo('name')]);});});},20);
+ add_action('admin_menu',function(){$h=add_menu_page('Почтовая студия','Почтовая студия','manage_options','msf',function(){echo '<div class="wrap" id="msf-root">Загрузка…</div>';});if(!$h)return;add_action('load-'.$h,function(){add_action('admin_enqueue_scripts',function(){wp_enqueue_media();wp_enqueue_style('msf',plugins_url('assets/app.css',__FILE__),[],'1.6.2');wp_enqueue_script('msf',plugins_url('assets/app.js',__FILE__),[],'1.6.2',true);wp_localize_script('msf','MSF',['url'=>rest_url(self::API.'/'),'nonce'=>wp_create_nonce('wp_rest'),'timezone'=>wp_timezone_string(),'images'=>plugins_url('assets/templates/',__FILE__),'home'=>home_url('/'),'site'=>get_bloginfo('name')]);});});},20);
  add_action('user_register',function($id){$u=get_userdata($id);if($u)self::event('register',['email'=>$u->user_email,'name'=>$u->display_name,'user_id'=>(string)$u->ID,'role'=>implode(',',$u->roles)],'u'.$id);},20);
  add_action('plugins_loaded',function(){if(function_exists('wc_get_order')){add_action('woocommerce_checkout_order_processed',function($id){self::order(wc_get_order($id));});add_action('woocommerce_store_api_checkout_order_processed',[__CLASS__,'order']);add_action('woocommerce_order_status_changed',function($id,$from,$to,$o){self::order($o,'status',wp_generate_uuid4(),$from,$to);},10,4);
  }if(class_exists('WPCF7_Submission')&&class_exists('WPCF7_ContactForm'))add_action('wpcf7_mail_sent',function($f){$s=WPCF7_Submission::get_instance();if(!$s)return;$posted=$s->get_posted_data();$ctx=self::cf7_context($f,$posted);if($ctx)self::event('cf7',$ctx,wp_generate_uuid4());});
@@ -70,7 +70,7 @@ final class MSF_Studio {
  PRIMARY KEY  (id),
  UNIQUE KEY batch_key (batch_key),
  KEY flow_id (flow_id)
- ) $c;");if($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s',$wpdb->esc_like($wpdb->prefix.'msf_trace')))===$wpdb->prefix.'msf_trace')update_option('msf_schema','1.6.1',false);self::schedule();}
+ ) $c;");if($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s',$wpdb->esc_like($wpdb->prefix.'msf_trace')))===$wpdb->prefix.'msf_trace')update_option('msf_schema','1.6.2',false);self::schedule();}
  static function cf7_context($form,$posted){$ctx=['form_id'=>(string)$form->id()];$fields=[];foreach((array)$posted as $key=>$value){if(strpos((string)$key,'_wpcf7')===0||$key==='_wpnonce')continue;$safe=sanitize_key($key);if(!$safe)continue;$vals=is_array($value)?array_map(function($v){return sanitize_text_field((string)$v);},$value):[sanitize_text_field((string)$value)];$vals=array_values(array_filter($vals,function($v){return $v!=='';}));$value=count($vals)>1?implode(', ',$vals):($vals[0]??'');$fields[$safe]=$value;}
  // Resolve the recipient from any CF7 email field, without assuming a field name.
  foreach($form->scan_form_tags(['basetype'=>'email']) as $tag){$email=$fields[sanitize_key($tag->name)]??'';if(is_email($email)){$ctx['email']=$email;break;}}
