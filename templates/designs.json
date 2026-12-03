@@ -1,0 +1,1151 @@
+[
+  {
+    "subject": "Новинки в электронном мире",
+    "design": {
+      "width": 660,
+      "bg": "#f8f8f8",
+      "paper": "#ffffff",
+      "preheader": "Новинки в электронном мире",
+      "blocks": [
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@cAPtVrZ.png",
+          "alt": "Электронный мир",
+          "width": 140,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "center",
+          "color": "#333333",
+          "text": "Новинки в Электронном Мире!",
+          "url": "",
+          "size": 24,
+          "fill": "#ffffff",
+          "top": 36,
+          "bottom": 36,
+          "left": 24,
+          "right": 24,
+          "photo": "@@ASSETS@@zUT2KtY.png"
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#333333",
+          "text": "У нас для вас отличные новости: электронный мир готов привнести в вашу жизнь порцию невероятных эмоций!",
+          "url": "",
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Узнать больше",
+          "url": "@@HOME@@",
+          "bg": "#76b900",
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@xOUyKXT.png",
+          "alt": "",
+          "width": 410,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@g5RXhWS.png",
+              "alt": "Quantum Ques",
+              "width": 275
+            },
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@3fahm4s.png",
+              "alt": "Epic Battle Royale Reloaded",
+              "width": 275
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#76b900",
+              "text": "Quantum Ques",
+              "url": "",
+              "size": 18
+            },
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#76b900",
+              "text": "Epic Battle Royale Reloaded",
+              "url": "",
+              "size": 18
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Погрузитесь в захватывающий космос и станьте пилотом межгалактического корабля. Исследуйте новые миры, сражайтесь с инопланетными существами и завоевывайте космические тайны.",
+              "url": ""
+            },
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Соберите свою команду, выбирайте стратегию и вступайте в эпическую битву, где только лучшие смогут остаться.",
+              "url": ""
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Вперёд! В космос!",
+              "url": "@@HOME@@",
+              "bg": "#76b900"
+            },
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Сражаться",
+              "url": "@@HOME@@",
+              "bg": "#76b900"
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@AEUJH9F.png",
+              "alt": "VR Escape Room Challenge",
+              "width": 275
+            },
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@yDzrhej.png",
+              "alt": "Cybernetic Recon",
+              "width": 275
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#76b900",
+              "text": "VR Escape Room Challenge",
+              "url": "",
+              "size": 18
+            },
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#76b900",
+              "text": "Cybernetic Recon",
+              "url": "",
+              "size": 18
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Забудьте о реальности и окунитесь в захватывающий мир виртуальных квестов. Решайте головоломки, ищите ключи и сражайтесь со временем.",
+              "url": ""
+            },
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Завоюйте город будущего, будучи кибернетическим агентом. Разгадывайте загадки, взламывайте системы и сражайтесь с теневыми организациями.",
+              "url": ""
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Подробнее",
+              "url": "@@HOME@@",
+              "bg": "#76b900"
+            },
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Стать агентом",
+              "url": "@@HOME@@",
+              "bg": "#76b900"
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#333333",
+          "text": "Есть вопросы? Свяжитесь с нами на сайте или в соцсетях.",
+          "url": "@@HOME@@",
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@lhzfmwc_1.png",
+          "alt": "VK",
+          "width": 30,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@hnrcvg8_1.png",
+          "alt": "Telegram",
+          "width": 30,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@i27pimx_1.png",
+          "alt": "YouTube",
+          "width": 30,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#333333",
+          "text": "Скачайте приложение и играйте где угодно",
+          "url": "",
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@AMM3hD0.png",
+          "alt": "Приложение",
+          "width": 40,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@Bfj8SVw.png",
+          "alt": "Приложение",
+          "width": 40,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#333333",
+          "text": "Вы получили письмо, потому что подписались на рассылку @@SITE@@ . Отписаться",
+          "url": "@@HOME@@",
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        }
+      ]
+    }
+  },
+  {
+    "subject": "Успейте получить 25% скидку на все новогодние подарки",
+    "design": {
+      "width": 660,
+      "bg": "#f8f8f8",
+      "paper": "#ffffff",
+      "preheader": "Успейте получить 25% скидку на все новогодние подарки",
+      "blocks": [
+        {
+          "type": "heading",
+          "align": "left",
+          "color": "#ffffff",
+          "text": "Последний шанс!",
+          "url": "",
+          "size": 30,
+          "fill": "#0a3d62",
+          "top": 36,
+          "bottom": 36,
+          "left": 24,
+          "right": 24,
+          "photo": "@@ASSETS@@6kAZoGP.png"
+        },
+        {
+          "type": "text",
+          "align": "left",
+          "color": "#ffffff",
+          "text": "Только сегодня! Успейте получить 25% скидку на все новогодние подарки. Порадуйте себя и близких!",
+          "url": "",
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#0a3d62",
+          "text": "Купить сейчас",
+          "url": "@@HOME@@",
+          "bg": "#ffffff",
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "center",
+          "color": "#0a3d62",
+          "text": "Выберите любимое",
+          "url": "",
+          "size": 24,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@m1dUY8Y.jpg",
+              "alt": "Чайный набор",
+              "width": 240
+            },
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@fjX32ek.jpg",
+              "alt": "Ароматическая свеча",
+              "width": 240
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "heading",
+              "align": "center",
+              "color": "#0a3d62",
+              "text": "Чайный набор",
+              "url": "",
+              "size": 18
+            },
+            {
+              "type": "heading",
+              "align": "center",
+              "color": "#0a3d62",
+              "text": "Ароматическая свеча",
+              "url": "",
+              "size": 18
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "text",
+              "align": "center",
+              "color": "#444444",
+              "text": "Незаменимый подарок для уютных зимних вечеров. Ассорти из 5 ароматов чая согреет в самые холодные дни.",
+              "url": ""
+            },
+            {
+              "type": "text",
+              "align": "center",
+              "color": "#444444",
+              "text": "Аромат корицы и цитрусов мгновенно создаёт праздничную атмосферу. Вдохновляет на волшебство.",
+              "url": ""
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Купить сейчас",
+              "url": "@@HOME@@",
+              "bg": "#0a3d62"
+            },
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Купить сейчас",
+              "url": "@@HOME@@",
+              "bg": "#0a3d62"
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@fseeWRS.jpg",
+              "alt": "Набор для выпечки",
+              "width": 240
+            },
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@y9Jt7Cy.jpg",
+              "alt": "Новогодний плед",
+              "width": 240
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "heading",
+              "align": "center",
+              "color": "#0a3d62",
+              "text": "Набор для выпечки",
+              "url": "",
+              "size": 18
+            },
+            {
+              "type": "heading",
+              "align": "center",
+              "color": "#0a3d62",
+              "text": "Новогодний плед",
+              "url": "",
+              "size": 18
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "text",
+              "align": "center",
+              "color": "#444444",
+              "text": "Испеките вместе с семьёй вкусное новогоднее печенье. Идеально для вечера!",
+              "url": ""
+            },
+            {
+              "type": "text",
+              "align": "center",
+              "color": "#444444",
+              "text": "Мягкий и тёплый плед с зимними узорами — лучший спутник для вечеров у камина.",
+              "url": ""
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Купить сейчас",
+              "url": "@@HOME@@",
+              "bg": "#0a3d62"
+            },
+            {
+              "type": "button",
+              "align": "center",
+              "color": "#ffffff",
+              "text": "Купить сейчас",
+              "url": "@@HOME@@",
+              "bg": "#0a3d62"
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@Tj8Mwj0.png",
+          "alt": "",
+          "width": 158,
+          "fill": "#0a3d62",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@n3gmbm7.png",
+          "alt": "Telegram",
+          "width": 35,
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "",
+          "url": "@@HOME@@",
+          "src": "@@ASSETS@@n2b8xlv.png",
+          "alt": "VK",
+          "width": 35,
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "left",
+          "color": "#ffffff",
+          "text": "Вы получили это письмо, так как подписались на рассылку на сайте @@SITE@@ .",
+          "url": "@@HOME@@",
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "text": "© @@SITE@@",
+          "fill": "#0a3d62",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        }
+      ]
+    }
+  },
+  {
+    "subject": "Особые условия на лечение зубов в честь нашего юбилея!",
+    "design": {
+      "width": 660,
+      "bg": "#ffffff",
+      "paper": "#ffffff",
+      "preheader": "Особые условия на лечение зубов в честь нашего юбилея!",
+      "blocks": [
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@gEIqyll.png",
+          "alt": "",
+          "width": 158,
+          "fill": "#0b5bdb",
+          "top": 36,
+          "bottom": 36,
+          "left": 24,
+          "right": 24,
+          "photo": "@@ASSETS@@qvZHRbM.png"
+        },
+        {
+          "type": "heading",
+          "align": "left",
+          "color": "#ffffff",
+          "text": "Улыбка, которая впечатляет!",
+          "url": "",
+          "size": 30,
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "left",
+          "color": "#ffffff",
+          "text": "Особые условия на лечение зубов в честь нашего юбилея!",
+          "url": "",
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Подробнее",
+          "url": "@@HOME@@",
+          "bg": "#f7822b",
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@XXHok4f.png",
+          "alt": "",
+          "width": 305,
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "center",
+          "color": "#0b5bdb",
+          "text": "Оформите свою улыбку с выгодой до 25%!",
+          "url": "",
+          "size": 18,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#333333",
+          "text": "Только с 10 ноября по 20 декабря — воспользуйтесь промокодом и получите скидку на следующие услуги.",
+          "url": "",
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@pinHRPt.png",
+              "alt": "Эстетическая реставрация зубов",
+              "width": 275
+            },
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@MRdUaYw.png",
+              "alt": "Профессиональная чистка и отбеливание",
+              "width": 275
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#333333",
+              "text": "Эстетическая реставрация зубов",
+              "url": "",
+              "size": 18
+            },
+            {
+              "type": "heading",
+              "align": "left",
+              "color": "#333333",
+              "text": "Профессиональная чистка и отбеливание",
+              "url": "",
+              "size": 18
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Преобразите свою улыбку и будьте уверены в себе на 100%!",
+              "url": ""
+            },
+            {
+              "type": "text",
+              "align": "left",
+              "color": "#444444",
+              "text": "Скидка 15% на все виды отбеливания и чистки зубов.",
+              "url": ""
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "left",
+          "color": "#333333",
+          "text": "Безболезненное лечение кариеса",
+          "url": "",
+          "size": 18,
+          "fill": "#f0f7ff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "left",
+          "color": "#333333",
+          "text": "Современные методики и технологии — залог вашего комфорта и здоровья.",
+          "url": "",
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Подробнее",
+          "url": "@@HOME@@",
+          "bg": "#f7822b",
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@gsiPIqo.png",
+          "alt": "Безболезненное лечение кариеса",
+          "width": 265,
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "image",
+          "align": "center",
+          "color": "#333333",
+          "text": "",
+          "url": "",
+          "src": "@@ASSETS@@deX2j0l.png",
+          "alt": "Имплантация с пожизненной гарантией",
+          "width": 265,
+          "fill": "#f0f7ff",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "left",
+          "color": "#333333",
+          "text": "Имплантация с пожизненной гарантией",
+          "url": "",
+          "size": 18,
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "left",
+          "color": "#333333",
+          "text": "Верните себе полноценную улыбку с помощью надёжных имплантов мировых брендов.",
+          "url": "",
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Подробнее",
+          "url": "@@HOME@@",
+          "bg": "#f7822b",
+          "fill": "#f0f7ff",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Акция действует с 10 ноября по 20 декабря",
+          "url": "",
+          "fill": "#0b5bdb",
+          "top": 16,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "heading",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Как получить промокод?",
+          "url": "",
+          "size": 24,
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "text",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Всё просто! Запишитесь на консультацию онлайн, и наш специалист отправит вам персональный промокод на почту.",
+          "url": "",
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 6,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "button",
+          "align": "center",
+          "color": "#ffffff",
+          "text": "Получить промокод",
+          "url": "@@HOME@@",
+          "bg": "#f7822b",
+          "fill": "#0b5bdb",
+          "top": 6,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        },
+        {
+          "type": "columns",
+          "cells": [
+            {
+              "type": "image",
+              "align": "center",
+              "color": "#333333",
+              "text": "",
+              "url": "",
+              "src": "@@ASSETS@@YN3LnYj.png",
+              "alt": "",
+              "width": 158
+            },
+            {
+              "type": "text",
+              "text": "· © @@SITE@@"
+            }
+          ],
+          "stack": false,
+          "gap": 12,
+          "fill": "#ffffff",
+          "top": 16,
+          "bottom": 18,
+          "left": 24,
+          "right": 24
+        }
+      ]
+    }
+  }
+]
