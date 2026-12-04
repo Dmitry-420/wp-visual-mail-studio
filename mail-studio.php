@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Почтовая студия — воронки WordPress
- * Version: 1.7.1
+ * Version: 1.7.2
  * Description: Сценарии и письма через wp_mail с визуальным редактором.
  * Requires PHP: 7.4
  * Requires at least: 6.2
@@ -20,7 +20,7 @@ final class MSF_Studio {
  add_action('init',function(){register_post_type(self::TYPE,['public'=>false,'show_ui'=>false,'supports'=>['title']]);});
  add_filter('cron_schedules',function($s){$s['msf_min']=['interval'=>60,'display'=>'Почтовая студия'];return $s;});
  add_action(self::TICK,[__CLASS__,'work']);add_action('rest_api_init',[__CLASS__,'routes']);
- add_action('admin_menu',function(){$h=add_menu_page('Почтовая студия','Почтовая студия','manage_options','msf',function(){echo '<div class="wrap" id="msf-root">Загрузка…</div>';});if(!$h)return;add_action('load-'.$h,function(){add_action('admin_enqueue_scripts',function(){wp_enqueue_media();wp_enqueue_style('msf',plugins_url('assets/app.css',__FILE__),[],'1.7.1');wp_enqueue_script('msf',plugins_url('assets/app.js',__FILE__),[],'1.7.1',true);wp_localize_script('msf','MSF',['url'=>rest_url(self::API.'/'),'nonce'=>wp_create_nonce('wp_rest'),'timezone'=>wp_timezone_string(),'images'=>plugins_url('assets/templates/',__FILE__),'home'=>home_url('/'),'site'=>get_bloginfo('name')]);});});},20);
+ add_action('admin_menu',function(){$h=add_menu_page('Почтовая студия','Почтовая студия','manage_options','msf',function(){echo '<div class="wrap" id="msf-root">Загрузка…</div>';});if(!$h)return;add_action('load-'.$h,function(){add_action('admin_enqueue_scripts',function(){wp_enqueue_media();wp_enqueue_style('msf',plugins_url('assets/app.css',__FILE__),[],'1.7.2');wp_enqueue_script('msf',plugins_url('assets/app.js',__FILE__),[],'1.7.2',true);wp_localize_script('msf','MSF',['url'=>rest_url(self::API.'/'),'nonce'=>wp_create_nonce('wp_rest'),'timezone'=>wp_timezone_string(),'images'=>plugins_url('assets/templates/',__FILE__),'home'=>home_url('/'),'site'=>get_bloginfo('name')]);});});},20);
  add_action('user_register',function($id){$u=get_userdata($id);if($u)self::event('register',['email'=>$u->user_email,'name'=>$u->display_name,'user_id'=>(string)$u->ID,'role'=>implode(',',$u->roles)],'u'.$id);},20);
  add_action('plugins_loaded',function(){if(function_exists('wc_get_order')){add_action('woocommerce_checkout_order_processed',function($id){self::order(wc_get_order($id));});add_action('woocommerce_store_api_checkout_order_processed',[__CLASS__,'order']);add_action('woocommerce_order_status_changed',function($id,$from,$to,$o){self::order($o,'status',wp_generate_uuid4(),$from,$to);},10,4);
  }if(class_exists('WPCF7_Submission')&&class_exists('WPCF7_ContactForm'))add_action('wpcf7_mail_sent',function($f){$s=WPCF7_Submission::get_instance();if(!$s)return;$posted=$s->get_posted_data();$ctx=self::cf7_context($f,$posted);if($ctx)self::event('cf7',$ctx,wp_generate_uuid4());});
