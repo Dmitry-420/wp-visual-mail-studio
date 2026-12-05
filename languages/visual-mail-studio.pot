@@ -1,0 +1,1631 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Visual Mail Studio 1.7.6\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.jsx:11
+msgid " Draft #"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid " Stack on mobile"
+msgstr ""
+
+#: src/app.jsx:15
+msgid " and refresh the lists."
+msgstr ""
+
+#: src/composer.jsx:12 src/composer.jsx:16 src/composer.jsx:20
+#: src/layout.mjs:7 mail-studio.php:145
+msgid " blocks"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:17 src/app.jsx:7 src/app.jsx:11
+#: src/app.jsx:15 mail-studio.php:147
+msgid " min"
+msgstr ""
+
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:15 src/layout.mjs:7
+#: src/letter.mjs:25 mail-studio.php:116 mail-studio.php:155
+msgid " of "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " recipients?"
+msgstr ""
+
+#: src/app.jsx:11
+msgid " saved but not started."
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · completed: "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · errors: "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · interval: "
+msgstr ""
+
+#: mail-studio.php:142
+msgid " · next step: "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · processing: "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · unsubscribed: "
+msgstr ""
+
+#: src/app.jsx:11
+msgid " · waiting: "
+msgstr ""
+
+#: src/app.jsx:14
+msgid " — plugin inactive"
+msgstr ""
+
+#: mail-studio.php:92
+msgid ", received "
+msgstr ""
+
+#: src/app.jsx:8
+msgid ""
+". Choose a replacement. The selection will not automatically change to "
+"“Any”."
+msgstr ""
+
+#: src/app.jsx:15
+msgid ". See the log for results."
+msgstr ""
+
+#: src/app.jsx:4
+msgid "<p>Hello, {{name}}!</p>"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Activate "
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Active"
+msgstr ""
+
+#: src/letter.mjs:25
+msgid "Add at least one block."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Add to canvas"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Add your first element."
+msgstr ""
+
+#: src/app.jsx:11 mail-studio.php:150
+msgid "Addresses"
+msgstr ""
+
+#: mail-studio.php:150
+msgid "Addresses can only be added before launch."
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Addresses loaded: "
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Alignment"
+msgstr ""
+
+#: src/composer.jsx:11 mail-studio.php:155
+msgid "Anna"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Any form"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Any role"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Any status"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Apply to block"
+msgstr ""
+
+#: src/composer.jsx:10 src/composer.jsx:17
+msgid "Background color"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Background image · HTTPS"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Block text"
+msgstr ""
+
+#: src/composer.jsx:8
+msgid "Bold"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Bottom"
+msgstr ""
+
+#: src/templates.jsx:9
+msgid "Built-in"
+msgstr ""
+
+#: src/composer.jsx:10 src/letter.mjs:3
+msgid "Button"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Button icon (HTTPS)"
+msgstr ""
+
+#: mail-studio.php:125
+msgid "Calling wp_mail()"
+msgstr ""
+
+#: src/letter.mjs:3
+msgid "Callout"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Campaign #"
+msgstr ""
+
+#: mail-studio.php:151
+msgid "Campaign already started."
+msgstr ""
+
+#: mail-studio.php:149
+msgid "Campaign not found."
+msgstr ""
+
+#: mail-studio.php:142
+msgid "Campaign paused after an error"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Campaign started. The scheduler will process the first email."
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Campaigns in this workflow"
+msgstr ""
+
+#: src/surface.jsx:6
+msgid "Canvas text"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Center"
+msgstr ""
+
+#: src/composer.jsx:16 src/composer.jsx:19 src/app.jsx:9 src/app.jsx:13
+#: src/app.jsx:15 src/letter.mjs:25 mail-studio.php:144 mail-studio.php:145
+#: mail-studio.php:155
+msgid "Check"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Check the address, subject, and email size."
+msgstr ""
+
+#: mail-studio.php:144
+msgid "Check the condition."
+msgstr ""
+
+#: mail-studio.php:145
+msgid "Check the connections."
+msgstr ""
+
+#: mail-studio.php:144
+msgid "Check the delay."
+msgstr ""
+
+#: src/letter.mjs:25
+msgid "Check the links. Images must use HTTPS URLs."
+msgstr ""
+
+#: src/templates.jsx:9
+msgid "Choose a template…"
+msgstr ""
+
+#: mail-studio.php:143
+msgid "Choose a trigger."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Choose an active workflow."
+msgstr ""
+
+#: src/letter.mjs:25
+msgid "Choose an image."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Choose background from media library"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Choose from media library"
+msgstr ""
+
+#: src/app.jsx:8
+msgid "Choose from the list"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Choose icon"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Choose recipients →"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Clear canvas"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Click to select · Double-click to edit text"
+msgstr ""
+
+#: src/composer.jsx:12 src/composer.jsx:17
+msgid "Close"
+msgstr ""
+
+#: src/composer.jsx:12
+msgid "Close without applying changes?"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:10
+msgid "Color"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17
+msgid "Column "
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Column element"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Column type"
+msgstr ""
+
+#: src/surface.jsx:7
+msgid "Column width"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Comparison"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Compiled HTML"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Completed"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:7 mail-studio.php:139
+msgid "Condition"
+msgstr ""
+
+#: mail-studio.php:139
+msgid "Condition: "
+msgstr ""
+
+#: mail-studio.php:133
+msgid "Confirm unsubscribe"
+msgstr ""
+
+#: mail-studio.php:145
+msgid "Connect one Start block to the next step."
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Contact Form 7 form"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Contact Form 7 is inactive."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Contains"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Corner radius, px"
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Could not add the job to the queue."
+msgstr ""
+
+#: mail-studio.php:136
+msgid "Could not check subscription status"
+msgstr ""
+
+#: mail-studio.php:103
+msgid "Could not check the limit: database lock unavailable. Run blocked."
+msgstr ""
+
+#: mail-studio.php:147
+msgid "Could not create the campaign."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Could not create the email template."
+msgstr ""
+
+#: src/app.jsx:13
+msgid "Could not load form fields"
+msgstr ""
+
+#: mail-studio.php:124
+msgid "Could not queue run"
+msgstr ""
+
+#: mail-studio.php:114
+msgid "Could not read run history. Run blocked."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Could not save the layout."
+msgstr ""
+
+#: mail-studio.php:142
+msgid "Could not save the step result"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Could not save workflow."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Cover"
+msgstr ""
+
+#: src/app.jsx:12
+msgid "Create / replace key"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Create and start a campaign for "
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Create and start · "
+msgstr ""
+
+#: mail-studio.php:5
+msgid ""
+"Create email campaigns and automated sequences with a visual editor. Trigger"
+" emails from WordPress, WooCommerce, and Contact Form 7 events — no coding "
+"required. The plugin interface is available in English and Russian."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Custom template name"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Date and time · "
+msgstr ""
+
+#: src/app.jsx:4 mail-studio.php:138
+msgid "Delay"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/composer.jsx:13 src/composer.jsx:17 src/app.jsx:15
+msgid "Delete"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Delete block"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "Delete element"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "Delete the selected element from the section?"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Delete this section?"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Delete this workflow and its queue?"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Delete workflow"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Deletion failed."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Desktop"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Destination URL"
+msgstr ""
+
+#: src/letter.mjs:3
+msgid "Divider"
+msgstr ""
+
+#: src/composer.jsx:20 src/app.jsx:11
+msgid "Draft"
+msgstr ""
+
+#: src/composer.jsx:17 src/app.jsx:11 mail-studio.php:147
+msgid "Duplicate"
+msgstr ""
+
+#: mail-studio.php:147
+msgid "Duplicate key."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "EMAIL AUTOMATION"
+msgstr ""
+
+#: src/app.jsx:11
+msgid ""
+"Each wp_mail call uses one interval, including retries. An error "
+"automatically pauses the campaign."
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Editable template"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Editor"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "Element background"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Element type"
+msgstr ""
+
+#: src/composer.jsx:12 src/composer.jsx:17
+msgid "Elements"
+msgstr ""
+
+#: src/composer.jsx:6 src/composer.jsx:17 src/app.jsx:4 src/app.jsx:10
+#: src/app.jsx:11 src/templates.jsx:9 src/letter.mjs:5 mail-studio.php:137
+msgid "Email"
+msgstr ""
+
+#: mail-studio.php:137
+msgid "Email accepted by wp_mail"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Email background"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Email builder"
+msgstr ""
+
+#: src/letter.mjs:5
+msgid "Email heading"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Email subject"
+msgstr ""
+
+#: src/templates.jsx:9
+msgid "Email templates"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Email width, px"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Enable the workflow."
+msgstr ""
+
+#: src/letter.mjs:25
+msgid "Enter a label and link for every button."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Enter a name and a nonempty layout of up to 500 KB."
+msgstr ""
+
+#: mail-studio.php:144
+msgid "Enter a public HTTPS URL."
+msgstr ""
+
+#: mail-studio.php:144
+msgid "Enter a subject and email content."
+msgstr ""
+
+#: src/composer.jsx:15
+msgid "Enter a subject."
+msgstr ""
+
+#: mail-studio.php:147
+msgid "Enter an interval between 1 and 1440 minutes."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Enter between 1 and 500 addresses."
+msgstr ""
+
+#: src/composer.jsx:16
+msgid "Enter the test recipient’s email address."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Equals"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Error: "
+msgstr ""
+
+#: mail-studio.php:120
+msgid "Event already queued"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Event details"
+msgstr ""
+
+#: mail-studio.php:92
+msgid "Event received: "
+msgstr ""
+
+#: src/composer.jsx:15 mail-studio.php:155
+msgid "Example"
+msgstr ""
+
+#: src/app.jsx:13
+msgid "Fields in the selected form"
+msgstr ""
+
+#: src/app.jsx:8
+msgid "Find by name…"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Font size, px"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/composer.jsx:2 src/composer.jsx:6
+#: src/composer.jsx:9 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:4
+#: src/app.jsx:8 src/app.jsx:15 mail-studio.php:5 mail-studio.php:31
+#: mail-studio.php:84 mail-studio.php:85 mail-studio.php:135
+#: mail-studio.php:155
+msgid "Form"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Form submitted"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "From media library"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Gap, px"
+msgstr ""
+
+#: src/app.jsx:12
+msgid "Generate a new key? The old key will stop working immediately."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Greater than"
+msgstr ""
+
+#: src/composer.jsx:19
+msgid "HTML email test"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "HTML preview"
+msgstr ""
+
+#: src/letter.mjs:3
+msgid "Heading"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Height, px"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/surface.jsx:6 src/surface.jsx:7 src/composer.jsx:10
+#: src/letter.mjs:3 src/letter.mjs:25
+msgid "Image"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/composer.jsx:10
+msgid "Image URL"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Image URL (HTTPS)"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/composer.jsx:10
+msgid "Image description"
+msgstr ""
+
+#: src/letter.mjs:5
+msgid "Important information"
+msgstr ""
+
+#: src/app.jsx:4 mail-studio.php:152
+msgid "Incoming webhook"
+msgstr ""
+
+#: src/composer.jsx:7
+msgid "Insert variable"
+msgstr ""
+
+#: src/composer.jsx:7
+msgid "Insert variable…"
+msgstr ""
+
+#: src/app.jsx:7
+msgid "Integration disabled"
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Interval"
+msgstr ""
+
+#: mail-studio.php:143
+msgid "Invalid block."
+msgstr ""
+
+#: mail-studio.php:147
+msgid "Invalid campaign key"
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Invalid key."
+msgstr ""
+
+#: mail-studio.php:133
+msgid "Invalid link."
+msgstr ""
+
+#: mail-studio.php:92
+msgid "Invalid recipient email address"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Invalid: "
+msgstr ""
+
+#: src/composer.jsx:8
+msgid "Italic"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Last 100 runs"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Last cron run:"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Last manual run:"
+msgstr ""
+
+#: src/letter.mjs:5
+msgid "Learn more"
+msgstr ""
+
+#: src/app.jsx:15
+msgid ""
+"Leave blank or enter 0 for unlimited runs. All queued runs count, including "
+"past and unfinished runs."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Leave without saving?"
+msgstr ""
+
+#: src/surface.jsx:5 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:7
+msgid "Left"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Left column, %"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Less than"
+msgstr ""
+
+#: mail-studio.php:150
+msgid "Limit: 200 addresses per request."
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Link (required for buttons)"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "Link URL"
+msgstr ""
+
+#: src/app.jsx:8
+msgid "List unavailable. Refresh the available options."
+msgstr ""
+
+#: src/app.jsx:13
+msgid "Loading fields…"
+msgstr ""
+
+#: src/app.jsx:6
+msgid "Loading options…"
+msgstr ""
+
+#: src/app.jsx:15 mail-studio.php:28
+msgid "Loading…"
+msgstr ""
+
+#: src/app.jsx:9 src/app.jsx:15
+msgid "Log and diagnostics"
+msgstr ""
+
+#: mail-studio.php:145
+msgid "Loops are not allowed."
+msgstr ""
+
+#: src/app.jsx:4 mail-studio.php:147 mail-studio.php:155
+msgid "Manual campaign"
+msgstr ""
+
+#: src/composer.jsx:9
+msgid "Media library unavailable. Paste an HTTPS image URL."
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Minutes"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Minutes between emails "
+msgstr ""
+
+#: src/composer.jsx:17 src/templates.jsx:9
+msgid "My templates"
+msgstr ""
+
+#: src/layout-ui.jsx:3 src/surface.jsx:5 src/surface.jsx:6 src/surface.jsx:7
+#: src/composer.jsx:6 src/composer.jsx:8 src/composer.jsx:13
+#: src/composer.jsx:17 src/composer.jsx:20 src/app.jsx:4 src/app.jsx:7
+#: src/app.jsx:8 src/app.jsx:9 src/app.jsx:11 src/app.jsx:12 src/app.jsx:13
+#: src/app.jsx:15 src/layout.mjs:6 src/layout.mjs:7 mail-studio.php:3
+msgid "Name"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "New workflow"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Next delivery no earlier than: "
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Next job:"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Next scheduled run:"
+msgstr ""
+
+#: src/composer.jsx:15 src/app.jsx:3 src/app.jsx:5 src/app.jsx:7 src/app.jsx:8
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:13 src/app.jsx:15 src/layout.mjs:6
+#: mail-studio.php:129 mail-studio.php:132
+msgid "No"
+msgstr ""
+
+#: src/app.jsx:13
+msgid "No CF7 tags found. Check that the form has named fields."
+msgstr ""
+
+#: src/app.jsx:11
+msgid "No campaigns yet."
+msgstr ""
+
+#: src/app.jsx:9
+msgid ""
+"No events yet. Enable the workflow, then change the status of a test order."
+msgstr ""
+
+#: src/app.jsx:8
+msgid "No matches."
+msgstr ""
+
+#: src/app.jsx:8
+msgid "No options available."
+msgstr ""
+
+#: src/app.jsx:8
+msgid ""
+"No published forms. Create a form in Contact Form 7 and refresh the list."
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Not yet"
+msgstr ""
+
+#: src/composer.jsx:20 src/app.jsx:15
+msgid "Open"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Open email builder"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Order #"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Order / run"
+msgstr ""
+
+#: src/composer.jsx:6 src/app.jsx:4
+msgid "Order number"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Order placed"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:7 src/app.jsx:15
+msgid "Order status"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:7 src/app.jsx:15
+msgid "Order status changed"
+msgstr ""
+
+#: src/composer.jsx:6 src/app.jsx:4
+msgid "Order total"
+msgstr ""
+
+#: src/surface.jsx:7
+msgid "Padding: "
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Page background"
+msgstr ""
+
+#: src/app.jsx:11
+msgid ""
+"Paste addresses or upload a text file. Separate addresses with line breaks, "
+"commas, or semicolons. Duplicates are removed. Only email subscribers who "
+"have given consent."
+msgstr ""
+
+#: src/composer.jsx:9 src/composer.jsx:17
+msgid "Paste an HTTPS image URL."
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15 mail-studio.php:155
+msgid "Pause"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Pause the workflow first."
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Paused"
+msgstr ""
+
+#: mail-studio.php:116
+msgid "Per-user run limit reached: "
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Phone"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Preheader"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Process due jobs for this workflow? This may send real emails."
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Process due jobs now"
+msgstr ""
+
+#: mail-studio.php:136
+msgid "Processing interrupted — check delivery"
+msgstr ""
+
+#: mail-studio.php:136
+msgid "Processing: "
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Provide a valid email and event_id (up to 200 characters)."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "Provide email and event_id."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Queue / refresh"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Queue is empty"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Queue this many addresses: "
+msgstr ""
+
+#: src/app.jsx:15 mail-studio.php:124
+msgid "Queued"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Queued: "
+msgstr ""
+
+#: src/app.jsx:9
+msgid "Ready to process:"
+msgstr ""
+
+#: src/composer.jsx:19
+msgid "Recipient address"
+msgstr ""
+
+#: mail-studio.php:151
+msgid "Recipient list is empty."
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Recipients and delivery"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Refresh forms"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Refresh roles"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Refresh statuses"
+msgstr ""
+
+#: src/app.jsx:12
+msgid ""
+"Repeated requests with the same event_id and email are ignored. Use a new "
+"event_id for each submission."
+msgstr ""
+
+#: src/composer.jsx:16
+msgid "Replace the current blocks in the editor?"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Replace the current draft?"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid ""
+"Replace this block’s HTML with the new layout? You can restore the original "
+"HTML later."
+msgstr ""
+
+#: src/app.jsx:5
+msgid "Request failed"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Restore original email"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Restore the email from before you used the builder?"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Resume"
+msgstr ""
+
+#: src/surface.jsx:5 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:7
+msgid "Right"
+msgstr ""
+
+#: src/composer.jsx:6
+msgid "Role"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Row settings"
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Run blocked by a site filter."
+msgstr ""
+
+#: mail-studio.php:92
+msgid "Run blocked by the msf_allow_enrollment filter"
+msgstr ""
+
+#: mail-studio.php:115
+msgid "Run history is corrupt. Run blocked."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Run limit per user"
+msgstr ""
+
+#: mail-studio.php:124
+msgid "Run queued"
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Running"
+msgstr ""
+
+#: src/app.jsx:7 src/app.jsx:15
+msgid ""
+"Runs only at checkout. For later changes, choose “Order status changed”."
+msgstr ""
+
+#: src/app.jsx:11 src/app.jsx:15 mail-studio.php:147
+msgid "Save and enable"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Save and enable the workflow first. "
+msgstr ""
+
+#: mail-studio.php:147
+msgid "Save and enable the workflow."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Save and pause"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Save as template"
+msgstr ""
+
+#: src/app.jsx:12 mail-studio.php:155
+msgid "Save the workflow first."
+msgstr ""
+
+#: src/app.jsx:14
+msgid "Saved and enabled."
+msgstr ""
+
+#: src/app.jsx:14
+msgid "Saved and paused."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Saved to My templates."
+msgstr ""
+
+#: src/app.jsx:8
+msgid "Search: "
+msgstr ""
+
+#: src/app.jsx:12
+msgid "Secret key — copy it now"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/composer.jsx:17
+msgid "Section"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Section background"
+msgstr ""
+
+#: src/layout-ui.jsx:4
+msgid "Section element"
+msgstr ""
+
+#: src/composer.jsx:8 src/composer.jsx:9 src/composer.jsx:13
+#: src/composer.jsx:18 src/app.jsx:4 src/app.jsx:13 src/app.jsx:15
+#: src/app.jsx:16 src/layout.mjs:7 mail-studio.php:147 mail-studio.php:152
+#: mail-studio.php:155
+msgid "Select"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Select a block on the canvas."
+msgstr ""
+
+#: src/composer.jsx:9
+msgid "Select an image"
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Select the Incoming webhook trigger."
+msgstr ""
+
+#: mail-studio.php:147 mail-studio.php:155
+msgid "Select the Manual campaign trigger."
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Selected form unavailable"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Selected role unavailable"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Selected status unavailable"
+msgstr ""
+
+#: src/app.jsx:12
+msgid ""
+"Send a POST request to this workflow URL with email, name, and a unique "
+"event_id. Pass the key in the X-MSF-Token header."
+msgstr ""
+
+#: src/composer.jsx:17 src/composer.jsx:19
+msgid "Send test"
+msgstr ""
+
+#: src/composer.jsx:17 src/letter.mjs:24
+msgid "Settings"
+msgstr ""
+
+#: src/app.jsx:9
+msgid ""
+"Site events and workflow steps, newest first. Refreshes every 6 seconds."
+msgstr ""
+
+#: mail-studio.php:92
+msgid "Skipped: expected "
+msgstr ""
+
+#: src/letter.mjs:3
+msgid "Spacer"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:8 src/app.jsx:4 mail-studio.php:121
+#: mail-studio.php:143 mail-studio.php:145
+msgid "Start"
+msgstr ""
+
+#: src/composer.jsx:6
+msgid "Status"
+msgstr ""
+
+#: src/composer.jsx:17 src/composer.jsx:20
+msgid "Subject"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "TXT / CSV file (addresses only) "
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Template section"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Test email address"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/surface.jsx:6 src/composer.jsx:8
+#: src/composer.jsx:10 src/composer.jsx:17 src/letter.mjs:3 mail-studio.php:13
+msgid "Text"
+msgstr ""
+
+#: mail-studio.php:145
+msgid "The canvas contains disconnected blocks."
+msgstr ""
+
+#: src/app.jsx:12
+msgid ""
+"The key will not be shown after you close the editor. If you replace it, "
+"update the external service."
+msgstr ""
+
+#: mail-studio.php:150 mail-studio.php:155
+msgid "The list contains an invalid email address."
+msgstr ""
+
+#: src/app.jsx:9
+msgid "The msf_tick event is not scheduled. "
+msgstr ""
+
+#: mail-studio.php:143
+msgid "The plugin required for this event is inactive."
+msgstr ""
+
+#: mail-studio.php:143
+msgid "The run limit must be an integer between 0 and 100000."
+msgstr ""
+
+#: src/app.jsx:9
+msgid "The scheduler is late. Check cron on your server. "
+msgstr ""
+
+#: mail-studio.php:143
+msgid "The selected value is no longer available. Update the Start block."
+msgstr ""
+
+#: src/app.jsx:9
+msgid ""
+"This does not bypass delays. Times use your browser’s time zone; delay "
+"deadlines in the log use the site’s time zone."
+msgstr ""
+
+#: src/app.jsx:15
+msgid "This workflow will run only for addresses you select and confirm."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Three columns"
+msgstr ""
+
+#: src/app.jsx:9 mail-studio.php:135
+msgid "Time"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Title"
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Top"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Total: "
+msgstr ""
+
+#: mail-studio.php:92
+msgid "Trigger matched: "
+msgstr ""
+
+#: mail-studio.php:133
+msgid "Try again later."
+msgstr ""
+
+#: src/letter.mjs:3
+msgid "Two columns"
+msgstr ""
+
+#: src/app.jsx:11
+msgid "Unique addresses: "
+msgstr ""
+
+#: mail-studio.php:151
+msgid "Unknown action."
+msgstr ""
+
+#: mail-studio.php:136
+msgid "Unknown workflow block"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Unlimited"
+msgstr ""
+
+#: src/composer.jsx:6 src/letter.mjs:6 mail-studio.php:136 mail-studio.php:137
+msgid "Unsubscribe"
+msgstr ""
+
+#: src/letter.mjs:6
+msgid "Unsubscribe from emails"
+msgstr ""
+
+#: mail-studio.php:137
+msgid "Unsubscribe from this list"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Until date"
+msgstr ""
+
+#: mail-studio.php:86 mail-studio.php:155
+msgid "Untitled"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "Updated: "
+msgstr ""
+
+#: src/letter.mjs:25
+msgid "Use an HTTPS URL for the background."
+msgstr ""
+
+#: src/app.jsx:13
+msgid "Use in condition"
+msgstr ""
+
+#: src/app.jsx:13
+msgid ""
+"Use these values in emails and outgoing webhooks. Fields are available only "
+"for this submission; no user metadata is created."
+msgstr ""
+
+#: src/app.jsx:4
+msgid "User ID"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "User registered"
+msgstr ""
+
+#: src/app.jsx:4
+msgid "User role"
+msgstr ""
+
+#: src/composer.jsx:14 src/app.jsx:14 src/app.jsx:15
+msgid "Value"
+msgstr ""
+
+#: src/app.jsx:15 mail-studio.php:3 mail-studio.php:26 mail-studio.php:28
+msgid "Visual Mail Studio"
+msgstr ""
+
+#: src/composer.jsx:20
+msgid "Visual layout · "
+msgstr ""
+
+#: src/app.jsx:9
+msgid "WP-Cron is disabled for page visits. Configure cron on your server. "
+msgstr ""
+
+#: src/app.jsx:15 mail-studio.php:124 mail-studio.php:137
+msgid "Wait"
+msgstr ""
+
+#: mail-studio.php:124 mail-studio.php:137
+msgid "Waiting"
+msgstr ""
+
+#: mail-studio.php:137
+msgid "Waiting for the campaign interval"
+msgstr ""
+
+#: mail-studio.php:124
+msgid "Waiting until "
+msgstr ""
+
+#: src/app.jsx:4 mail-studio.php:140
+msgid "Webhook"
+msgstr ""
+
+#: mail-studio.php:140
+msgid "Webhook failed: "
+msgstr ""
+
+#: mail-studio.php:140
+msgid "Webhook: "
+msgstr ""
+
+#: src/app.jsx:4
+msgid "Welcome!"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "When should this workflow start?"
+msgstr ""
+
+#: src/composer.jsx:10
+msgid "Width, px"
+msgstr ""
+
+#: mail-studio.php:152
+msgid "Workflow disabled."
+msgstr ""
+
+#: mail-studio.php:143
+msgid "Workflow is corrupt or too large."
+msgstr ""
+
+#: mail-studio.php:146 mail-studio.php:154
+msgid "Workflow not found."
+msgstr ""
+
+#: mail-studio.php:151
+msgid "Workflow paused."
+msgstr ""
+
+#: src/app.jsx:7
+msgid "Yes"
+msgstr ""
+
+#: mail-studio.php:133
+msgid "You have been unsubscribed."
+msgstr ""
+
+#: src/composer.jsx:17
+msgid "Your headline"
+msgstr ""
+
+#: src/letter.mjs:5
+msgid "Your text"
+msgstr ""
+
+#: mail-studio.php:155
+msgid "[Test] "
+msgstr ""
+
+#: src/app.jsx:11
+msgid "after cron runs"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:17 src/layout.mjs:7 src/layout.mjs:8
+#: src/letter.mjs:21
+msgid "bottom"
+msgstr ""
+
+#: src/layout-ui.jsx:4 src/surface.jsx:7 src/composer.jsx:10
+#: src/composer.jsx:12 src/composer.jsx:17 src/layout.mjs:2 src/layout.mjs:7
+#: src/letter.mjs:5 src/letter.mjs:10 src/letter.mjs:12 src/letter.mjs:20
+#: src/letter.mjs:25
+msgid "cell"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:8 src/app.jsx:15 mail-studio.php:85
+#: mail-studio.php:86 mail-studio.php:88 mail-studio.php:143
+msgid "forms"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17 src/layout.mjs:7
+#: src/layout.mjs:8 src/letter.mjs:5 src/letter.mjs:11 src/letter.mjs:16
+#: src/letter.mjs:21 src/letter.mjs:24
+msgid "left"
+msgstr ""
+
+#: src/composer.jsx:20 src/app.jsx:9 src/layout.mjs:7 src/letter.mjs:15
+#: src/letter.mjs:24 mail-studio.php:155
+msgid "none"
+msgstr ""
+
+#: mail-studio.php:125
+msgid "pre_wp_mail: a mail plugin intercepted delivery"
+msgstr ""
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17 src/layout.mjs:7
+#: src/layout.mjs:8 src/letter.mjs:11 src/letter.mjs:21 src/letter.mjs:24
+msgid "right"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:15 mail-studio.php:29 mail-studio.php:85
+#: mail-studio.php:87 mail-studio.php:88 mail-studio.php:143
+msgid "roles"
+msgstr ""
+
+#: src/app.jsx:9
+msgid "run #"
+msgstr ""
+
+#: src/app.jsx:9 src/templates.jsx:6 mail-studio.php:28 mail-studio.php:152
+msgid "site"
+msgstr ""
+
+#: src/app.jsx:4 src/app.jsx:15 mail-studio.php:85 mail-studio.php:87
+#: mail-studio.php:88 mail-studio.php:143
+msgid "statuses"
+msgstr ""
+
+#: src/layout-ui.jsx:3 src/surface.jsx:5 src/surface.jsx:7 src/composer.jsx:13
+#: src/composer.jsx:17 src/app.jsx:7 src/app.jsx:11 src/app.jsx:12
+#: src/app.jsx:15 src/layout.mjs:7 src/layout.mjs:8 src/letter.mjs:12
+#: src/letter.mjs:17 src/letter.mjs:21 mail-studio.php:51 mail-studio.php:93
+#: mail-studio.php:126 mail-studio.php:133 mail-studio.php:136
+msgid "top"
+msgstr ""
+
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:12 src/app.jsx:15
+#: mail-studio.php:136 mail-studio.php:147 mail-studio.php:155
+msgid "workflow"
+msgstr ""
+
+#: src/composer.jsx:16 src/composer.jsx:19
+msgid "wp_mail accepted the test email. Check your inbox."
+msgstr ""
+
+#: mail-studio.php:155
+msgid "wp_mail did not accept the test email."
+msgstr ""
+
+#: mail-studio.php:137
+msgid "wp_mail failed"
+msgstr ""
+
+#: mail-studio.php:125
+msgid "wp_mail() returned "
+msgstr ""
+
+#: src/app.jsx:15
+msgid "← Workflows"
+msgstr ""
+
+#: src/composer.jsx:17 src/app.jsx:15
+msgid "↶ Undo"
+msgstr ""
+
+#: src/composer.jsx:17 src/app.jsx:15
+msgid "↷ Redo"
+msgstr ""
+
+#: src/surface.jsx:7
+msgid "＋ Add block"
+msgstr ""
+
+#: src/app.jsx:15
+msgid "＋ Create workflow"
+msgstr ""
+
+#: src/surface.jsx:6
+msgid "＋ Image"
+msgstr ""
+
+msgid "Create and start a campaign for %d recipient?"
+msgid_plural "Create and start a campaign for %d recipients?"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Visual layout · %d block"
+msgid_plural "Visual layout · %d blocks"
+msgstr[0] ""
+msgstr[1] ""

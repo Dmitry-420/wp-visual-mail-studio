@@ -1,0 +1,1665 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Visual Mail Studio 1.7.6\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/app.jsx:11
+msgid " Draft #"
+msgstr " Черновик №"
+
+#: src/composer.jsx:17
+msgid " Stack on mobile"
+msgstr " На телефоне — в столбик"
+
+#: src/app.jsx:15
+msgid " and refresh the lists."
+msgstr " и обновите списки."
+
+#: src/composer.jsx:12 src/composer.jsx:16 src/composer.jsx:20
+#: src/layout.mjs:7 mail-studio.php:145
+msgid " blocks"
+msgstr " блоков"
+
+#: src/surface.jsx:7 src/composer.jsx:17 src/app.jsx:7 src/app.jsx:11
+#: src/app.jsx:15 mail-studio.php:147
+msgid " min"
+msgstr " мин"
+
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:15 src/layout.mjs:7
+#: src/letter.mjs:25 mail-studio.php:116 mail-studio.php:155
+msgid " of "
+msgstr " из "
+
+#: src/app.jsx:11
+msgid " recipients?"
+msgstr " адресов?"
+
+#: src/app.jsx:11
+msgid " saved but not started."
+msgstr " сохранён; он не запущен."
+
+#: src/app.jsx:11
+msgid " · completed: "
+msgstr " · завершено: "
+
+#: src/app.jsx:11
+msgid " · errors: "
+msgstr " · ошибки: "
+
+#: src/app.jsx:11
+msgid " · interval: "
+msgstr " · интервал "
+
+#: mail-studio.php:142
+msgid " · next step: "
+msgstr " · следующий шаг: "
+
+#: src/app.jsx:11
+msgid " · processing: "
+msgstr " · в работе: "
+
+#: src/app.jsx:11
+msgid " · unsubscribed: "
+msgstr " · отписаны: "
+
+#: src/app.jsx:11
+msgid " · waiting: "
+msgstr " · ожидают: "
+
+#: src/app.jsx:14
+msgid " — plugin inactive"
+msgstr " — плагин не активен"
+
+#: mail-studio.php:92
+msgid ", received "
+msgstr ", получено "
+
+#: src/app.jsx:8
+msgid ""
+". Choose a replacement. The selection will not automatically change to "
+"“Any”."
+msgstr ". Выберите замену. Автоматической замены на «любая» не будет."
+
+#: src/app.jsx:15
+msgid ". See the log for results."
+msgstr ". Результат — в журнале."
+
+#: src/app.jsx:4
+msgid "<p>Hello, {{name}}!</p>"
+msgstr "<p>Здравствуйте, {{name}}!</p>"
+
+#: src/app.jsx:15
+msgid "Activate "
+msgstr "Активируйте "
+
+#: src/app.jsx:15
+msgid "Active"
+msgstr "Активна"
+
+#: src/letter.mjs:25
+msgid "Add at least one block."
+msgstr "Добавьте хотя бы один блок."
+
+#: src/composer.jsx:17
+msgid "Add to canvas"
+msgstr "Добавить на холст"
+
+#: src/composer.jsx:17
+msgid "Add your first element."
+msgstr "Добавьте первый элемент."
+
+#: src/app.jsx:11 mail-studio.php:150
+msgid "Addresses"
+msgstr "Адреса"
+
+#: mail-studio.php:150
+msgid "Addresses can only be added before launch."
+msgstr "Добавлять адреса можно только до запуска."
+
+#: src/app.jsx:11
+msgid "Addresses loaded: "
+msgstr "Загружено адресов: "
+
+#: src/composer.jsx:10
+msgid "Alignment"
+msgstr "Выравнивание"
+
+#: src/composer.jsx:11 mail-studio.php:155
+msgid "Anna"
+msgstr "Анна"
+
+#: src/app.jsx:4
+msgid "Any form"
+msgstr "Любая форма"
+
+#: src/app.jsx:4
+msgid "Any role"
+msgstr "Любая роль"
+
+#: src/app.jsx:4
+msgid "Any status"
+msgstr "Любой статус"
+
+#: src/composer.jsx:17
+msgid "Apply to block"
+msgstr "Применить к блоку"
+
+#: src/composer.jsx:10 src/composer.jsx:17
+msgid "Background color"
+msgstr "Цвет фона"
+
+#: src/composer.jsx:17
+msgid "Background image · HTTPS"
+msgstr "Фоновая фотография · HTTPS"
+
+#: src/composer.jsx:10
+msgid "Block text"
+msgstr "Текст блока"
+
+#: src/composer.jsx:8
+msgid "Bold"
+msgstr "Жирный"
+
+#: src/composer.jsx:17
+msgid "Bottom"
+msgstr "Снизу"
+
+#: src/templates.jsx:9
+msgid "Built-in"
+msgstr "Встроенные"
+
+#: src/composer.jsx:10 src/letter.mjs:3
+msgid "Button"
+msgstr "Кнопка"
+
+#: src/composer.jsx:10
+msgid "Button icon (HTTPS)"
+msgstr "Иконка кнопки (HTTPS)"
+
+#: mail-studio.php:125
+msgid "Calling wp_mail()"
+msgstr "Вызов wp_mail()"
+
+#: src/letter.mjs:3
+msgid "Callout"
+msgstr "Плашка"
+
+#: src/app.jsx:11
+msgid "Campaign #"
+msgstr "Рассылка №"
+
+#: mail-studio.php:151
+msgid "Campaign already started."
+msgstr "Рассылка уже запущена."
+
+#: mail-studio.php:149
+msgid "Campaign not found."
+msgstr "Рассылка не найдена."
+
+#: mail-studio.php:142
+msgid "Campaign paused after an error"
+msgstr "Рассылка приостановлена из-за ошибки"
+
+#: src/app.jsx:11
+msgid "Campaign started. The scheduler will process the first email."
+msgstr "Рассылка запущена. Первое письмо будет обработано планировщиком."
+
+#: src/app.jsx:11
+msgid "Campaigns in this workflow"
+msgstr "Рассылки этой воронки"
+
+#: src/surface.jsx:6
+msgid "Canvas text"
+msgstr "Текст на холсте"
+
+#: src/composer.jsx:10
+msgid "Center"
+msgstr "По центру"
+
+#: src/composer.jsx:16 src/composer.jsx:19 src/app.jsx:9 src/app.jsx:13
+#: src/app.jsx:15 src/letter.mjs:25 mail-studio.php:144 mail-studio.php:145
+#: mail-studio.php:155
+msgid "Check"
+msgstr "Проверить"
+
+#: mail-studio.php:155
+msgid "Check the address, subject, and email size."
+msgstr "Проверьте адрес, тему и размер письма."
+
+#: mail-studio.php:144
+msgid "Check the condition."
+msgstr "Проверьте условие."
+
+#: mail-studio.php:145
+msgid "Check the connections."
+msgstr "Проверьте связи."
+
+#: mail-studio.php:144
+msgid "Check the delay."
+msgstr "Проверьте задержку."
+
+#: src/letter.mjs:25
+msgid "Check the links. Images must use HTTPS URLs."
+msgstr "Проверьте ссылки. Изображения должны иметь HTTPS-адрес."
+
+#: src/templates.jsx:9
+msgid "Choose a template…"
+msgstr "Выбрать шаблон…"
+
+#: mail-studio.php:143
+msgid "Choose a trigger."
+msgstr "Выберите событие старта."
+
+#: mail-studio.php:155
+msgid "Choose an active workflow."
+msgstr "Выберите активную воронку."
+
+#: src/letter.mjs:25
+msgid "Choose an image."
+msgstr "Укажите изображение."
+
+#: src/composer.jsx:17
+msgid "Choose background from media library"
+msgstr "Фон из медиатеки"
+
+#: src/composer.jsx:10
+msgid "Choose from media library"
+msgstr "Выбрать из медиатеки"
+
+#: src/app.jsx:8
+msgid "Choose from the list"
+msgstr "Выберите из списка"
+
+#: src/composer.jsx:10
+msgid "Choose icon"
+msgstr "Выбрать иконку"
+
+#: src/app.jsx:15
+msgid "Choose recipients →"
+msgstr "Выбрать получателей →"
+
+#: src/composer.jsx:17
+msgid "Clear canvas"
+msgstr "Очистить холст"
+
+#: src/composer.jsx:17
+msgid "Click to select · Double-click to edit text"
+msgstr "Клик — выбрать · двойной клик — изменить текст"
+
+#: src/composer.jsx:12 src/composer.jsx:17
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/composer.jsx:12
+msgid "Close without applying changes?"
+msgstr "Закрыть без применения изменений?"
+
+#: src/surface.jsx:7 src/composer.jsx:10
+msgid "Color"
+msgstr "Цвет"
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17
+msgid "Column "
+msgstr "Колонка "
+
+#: src/composer.jsx:17
+msgid "Column element"
+msgstr "Элемент колонки"
+
+#: src/composer.jsx:10
+msgid "Column type"
+msgstr "Тип колонки"
+
+#: src/surface.jsx:7
+msgid "Column width"
+msgstr "Ширина колонок"
+
+#: src/app.jsx:15
+msgid "Comparison"
+msgstr "Сравнение"
+
+#: src/composer.jsx:20
+msgid "Compiled HTML"
+msgstr "Скомпилированный HTML"
+
+#: src/app.jsx:11
+msgid "Completed"
+msgstr "Завершена"
+
+#: src/app.jsx:4 src/app.jsx:7 mail-studio.php:139
+msgid "Condition"
+msgstr "Условие"
+
+#: mail-studio.php:139
+msgid "Condition: "
+msgstr "Условие: "
+
+#: mail-studio.php:133
+msgid "Confirm unsubscribe"
+msgstr "Подтвердить отписку"
+
+#: mail-studio.php:145
+msgid "Connect one Start block to the next step."
+msgstr "Нужен один старт и следующий шаг."
+
+#: src/app.jsx:4
+msgid "Contact Form 7 form"
+msgstr "Форма Contact Form 7"
+
+#: mail-studio.php:155
+msgid "Contact Form 7 is inactive."
+msgstr "Contact Form 7 не активен."
+
+#: src/app.jsx:15
+msgid "Contains"
+msgstr "Содержит"
+
+#: src/composer.jsx:10
+msgid "Corner radius, px"
+msgstr "Скругление, px"
+
+#: mail-studio.php:152
+msgid "Could not add the job to the queue."
+msgstr "Не удалось записать в очередь."
+
+#: mail-studio.php:136
+msgid "Could not check subscription status"
+msgstr "Ошибка проверки отписки"
+
+#: mail-studio.php:103
+msgid "Could not check the limit: database lock unavailable. Run blocked."
+msgstr "Не удалось проверить лимит: блокировка БД недоступна; запуск запрещён"
+
+#: mail-studio.php:147
+msgid "Could not create the campaign."
+msgstr "Не удалось создать рассылку."
+
+#: mail-studio.php:155
+msgid "Could not create the email template."
+msgstr "Не удалось создать шаблон письма."
+
+#: src/app.jsx:13
+msgid "Could not load form fields"
+msgstr "Не удалось загрузить поля формы"
+
+#: mail-studio.php:124
+msgid "Could not queue run"
+msgstr "Ошибка записи в очередь"
+
+#: mail-studio.php:114
+msgid "Could not read run history. Run blocked."
+msgstr "Не удалось прочитать историю запусков; запуск запрещён"
+
+#: mail-studio.php:155
+msgid "Could not save the layout."
+msgstr "Не удалось записать макет."
+
+#: mail-studio.php:142
+msgid "Could not save the step result"
+msgstr "Не удалось сохранить результат шага"
+
+#: mail-studio.php:155
+msgid "Could not save workflow."
+msgstr "Не удалось сохранить воронку."
+
+#: src/composer.jsx:17
+msgid "Cover"
+msgstr "Обложка"
+
+#: src/app.jsx:12
+msgid "Create / replace key"
+msgstr "Создать / заменить ключ"
+
+#: src/app.jsx:11
+msgid "Create and start a campaign for "
+msgstr "Создать и запустить рассылку на "
+
+#: src/app.jsx:11
+msgid "Create and start · "
+msgstr "Создать и запустить · "
+
+#: mail-studio.php:5
+msgid ""
+"Create email campaigns and automated sequences with a visual editor. Trigger"
+" emails from WordPress, WooCommerce, and Contact Form 7 events — no coding "
+"required. The plugin interface is available in English and Russian."
+msgstr ""
+"Создавайте рассылки и автоматические цепочки писем в визуальном редакторе. "
+"Отправляйте письма по событиям WordPress, WooCommerce и Contact Form 7 без "
+"программирования. Интерфейс доступен на английском и русском."
+
+#: src/composer.jsx:17
+msgid "Custom template name"
+msgstr "Название пользовательского шаблона"
+
+#: src/app.jsx:15
+msgid "Date and time · "
+msgstr "Дата и время · "
+
+#: src/app.jsx:4 mail-studio.php:138
+msgid "Delay"
+msgstr "Задержка"
+
+#: src/layout-ui.jsx:4 src/composer.jsx:13 src/composer.jsx:17 src/app.jsx:15
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/app.jsx:15
+msgid "Delete block"
+msgstr "Удалить блок"
+
+#: src/layout-ui.jsx:4
+msgid "Delete element"
+msgstr "Удалить элемент"
+
+#: src/layout-ui.jsx:4
+msgid "Delete the selected element from the section?"
+msgstr "Удалить выбранный элемент внутри секции?"
+
+#: src/composer.jsx:17
+msgid "Delete this section?"
+msgstr "Удалить секцию?"
+
+#: src/app.jsx:15
+msgid "Delete this workflow and its queue?"
+msgstr "Удалить воронку и её очередь?"
+
+#: src/app.jsx:15
+msgid "Delete workflow"
+msgstr "Удалить воронку"
+
+#: mail-studio.php:155
+msgid "Deletion failed."
+msgstr "Ошибка удаления."
+
+#: src/composer.jsx:17
+msgid "Desktop"
+msgstr "Компьютер"
+
+#: src/app.jsx:15
+msgid "Destination URL"
+msgstr "URL получения данных"
+
+#: src/letter.mjs:3
+msgid "Divider"
+msgstr "Разделитель"
+
+#: src/composer.jsx:20 src/app.jsx:11
+msgid "Draft"
+msgstr "Черновик"
+
+#: src/composer.jsx:17 src/app.jsx:11 mail-studio.php:147
+msgid "Duplicate"
+msgstr "Копия"
+
+#: mail-studio.php:147
+msgid "Duplicate key."
+msgstr "Повторный ключ."
+
+#: src/app.jsx:15
+msgid "EMAIL AUTOMATION"
+msgstr "АВТОМАТИЗАЦИЯ ПИСЕМ"
+
+#: src/app.jsx:11
+msgid ""
+"Each wp_mail call uses one interval, including retries. An error "
+"automatically pauses the campaign."
+msgstr ""
+"Каждый вызов wp_mail занимает один интервал, включая повтор после ошибки. "
+"При ошибке рассылка автоматически ставится на паузу."
+
+#: src/composer.jsx:20
+msgid "Editable template"
+msgstr "Редактируемый шаблон"
+
+#: src/app.jsx:15
+msgid "Editor"
+msgstr "Редактор"
+
+#: src/layout-ui.jsx:4
+msgid "Element background"
+msgstr "Фон элемента"
+
+#: src/composer.jsx:17
+msgid "Element type"
+msgstr "Тип элемента"
+
+#: src/composer.jsx:12 src/composer.jsx:17
+msgid "Elements"
+msgstr "Элементы"
+
+#: src/composer.jsx:6 src/composer.jsx:17 src/app.jsx:4 src/app.jsx:10
+#: src/app.jsx:11 src/templates.jsx:9 src/letter.mjs:5 mail-studio.php:137
+msgid "Email"
+msgstr "Письмо"
+
+#: mail-studio.php:137
+msgid "Email accepted by wp_mail"
+msgstr "Письмо принято wp_mail"
+
+#: src/composer.jsx:17
+msgid "Email background"
+msgstr "Цвет письма"
+
+#: src/composer.jsx:17
+msgid "Email builder"
+msgstr "Конструктор письма"
+
+#: src/letter.mjs:5
+msgid "Email heading"
+msgstr "Заголовок письма"
+
+#: src/composer.jsx:17
+msgid "Email subject"
+msgstr "Тема письма"
+
+#: src/templates.jsx:9
+msgid "Email templates"
+msgstr "Шаблоны писем"
+
+#: src/composer.jsx:17
+msgid "Email width, px"
+msgstr "Ширина письма, px"
+
+#: mail-studio.php:155
+msgid "Enable the workflow."
+msgstr "Включите воронку."
+
+#: src/letter.mjs:25
+msgid "Enter a label and link for every button."
+msgstr "Укажите название и ссылку каждой кнопки."
+
+#: mail-studio.php:155
+msgid "Enter a name and a nonempty layout of up to 500 KB."
+msgstr "Укажите название и непустой макет до 500 КБ."
+
+#: mail-studio.php:144
+msgid "Enter a public HTTPS URL."
+msgstr "Введите публичный HTTPS URL."
+
+#: mail-studio.php:144
+msgid "Enter a subject and email content."
+msgstr "Заполните тему и письмо."
+
+#: src/composer.jsx:15
+msgid "Enter a subject."
+msgstr "Укажите тему."
+
+#: mail-studio.php:147
+msgid "Enter an interval between 1 and 1440 minutes."
+msgstr "Интервал должен быть от 1 до 1440 минут."
+
+#: mail-studio.php:155
+msgid "Enter between 1 and 500 addresses."
+msgstr "Нужно от 1 до 500 адресов."
+
+#: src/composer.jsx:16
+msgid "Enter the test recipient’s email address."
+msgstr "Укажите адрес получателя теста."
+
+#: src/app.jsx:15
+msgid "Equals"
+msgstr "Равно"
+
+#: src/app.jsx:11
+msgid "Error: "
+msgstr "Ошибка: "
+
+#: mail-studio.php:120
+msgid "Event already queued"
+msgstr "Событие уже поставлено в очередь"
+
+#: src/app.jsx:9
+msgid "Event details"
+msgstr "Что произошло"
+
+#: mail-studio.php:92
+msgid "Event received: "
+msgstr "Получено событие: "
+
+#: src/composer.jsx:15 mail-studio.php:155
+msgid "Example"
+msgstr "Пример"
+
+#: src/app.jsx:13
+msgid "Fields in the selected form"
+msgstr "Поля выбранной формы"
+
+#: src/app.jsx:8
+msgid "Find by name…"
+msgstr "Найти по названию…"
+
+#: src/composer.jsx:10
+msgid "Font size, px"
+msgstr "Размер текста, px"
+
+#: src/layout-ui.jsx:4 src/composer.jsx:2 src/composer.jsx:6
+#: src/composer.jsx:9 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:4
+#: src/app.jsx:8 src/app.jsx:15 mail-studio.php:5 mail-studio.php:31
+#: mail-studio.php:84 mail-studio.php:85 mail-studio.php:135
+#: mail-studio.php:155
+msgid "Form"
+msgstr "Форма"
+
+#: src/app.jsx:4
+msgid "Form submitted"
+msgstr "Отправлена форма"
+
+#: src/layout-ui.jsx:4
+msgid "From media library"
+msgstr "Из медиатеки"
+
+#: src/composer.jsx:17
+msgid "Gap, px"
+msgstr "Промежуток, px"
+
+#: src/app.jsx:12
+msgid "Generate a new key? The old key will stop working immediately."
+msgstr "Создать новый ключ? Старый ключ сразу перестанет работать."
+
+#: src/app.jsx:15
+msgid "Greater than"
+msgstr "Численно больше"
+
+#: src/composer.jsx:19
+msgid "HTML email test"
+msgstr "Тест HTML-письма"
+
+#: src/composer.jsx:20
+msgid "HTML preview"
+msgstr "Предпросмотр HTML"
+
+#: src/letter.mjs:3
+msgid "Heading"
+msgstr "Заголовок"
+
+#: src/composer.jsx:10
+msgid "Height, px"
+msgstr "Высота, px"
+
+#: src/layout-ui.jsx:4 src/surface.jsx:6 src/surface.jsx:7 src/composer.jsx:10
+#: src/letter.mjs:3 src/letter.mjs:25
+msgid "Image"
+msgstr "Изображение"
+
+#: src/layout-ui.jsx:4 src/composer.jsx:10
+msgid "Image URL"
+msgstr "Адрес картинки"
+
+#: src/composer.jsx:10
+msgid "Image URL (HTTPS)"
+msgstr "Адрес картинки (HTTPS)"
+
+#: src/layout-ui.jsx:4 src/composer.jsx:10
+msgid "Image description"
+msgstr "Описание картинки"
+
+#: src/letter.mjs:5
+msgid "Important information"
+msgstr "Важная информация"
+
+#: src/app.jsx:4 mail-studio.php:152
+msgid "Incoming webhook"
+msgstr "Входящий вебхук"
+
+#: src/composer.jsx:7
+msgid "Insert variable"
+msgstr "Вставить переменную"
+
+#: src/composer.jsx:7
+msgid "Insert variable…"
+msgstr "Вставить переменную…"
+
+#: src/app.jsx:7
+msgid "Integration disabled"
+msgstr "Интеграция отключена"
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Interval"
+msgstr "Интервал"
+
+#: mail-studio.php:143
+msgid "Invalid block."
+msgstr "Некорректный блок."
+
+#: mail-studio.php:147
+msgid "Invalid campaign key"
+msgstr "Некорректный ключ рассылки"
+
+#: mail-studio.php:152
+msgid "Invalid key."
+msgstr "Неверный ключ."
+
+#: mail-studio.php:133
+msgid "Invalid link."
+msgstr "Неверная ссылка."
+
+#: mail-studio.php:92
+msgid "Invalid recipient email address"
+msgstr "Нет корректного email получателя"
+
+#: src/app.jsx:11
+msgid "Invalid: "
+msgstr "Некорректных: "
+
+#: src/composer.jsx:8
+msgid "Italic"
+msgstr "Курсив"
+
+#: src/app.jsx:15
+msgid "Last 100 runs"
+msgstr "Последние 100 запусков"
+
+#: src/app.jsx:9
+msgid "Last cron run:"
+msgstr "Последний запуск по cron:"
+
+#: src/app.jsx:9
+msgid "Last manual run:"
+msgstr "Ручной запуск:"
+
+#: src/letter.mjs:5
+msgid "Learn more"
+msgstr "Перейти"
+
+#: src/app.jsx:15
+msgid ""
+"Leave blank or enter 0 for unlimited runs. All queued runs count, including "
+"past and unfinished runs."
+msgstr ""
+"Пусто или 0 — без ограничений. Считаются все поставленные в очередь запуски "
+"этой воронки, включая прежние и незавершённые."
+
+#: src/app.jsx:15
+msgid "Leave without saving?"
+msgstr "Выйти без сохранения?"
+
+#: src/surface.jsx:5 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:7
+msgid "Left"
+msgstr "Слева"
+
+#: src/composer.jsx:17
+msgid "Left column, %"
+msgstr "Левая колонка, %"
+
+#: src/app.jsx:15
+msgid "Less than"
+msgstr "Численно меньше"
+
+#: mail-studio.php:150
+msgid "Limit: 200 addresses per request."
+msgstr "Допустимо до 200 адресов за запрос."
+
+#: src/composer.jsx:10
+msgid "Link (required for buttons)"
+msgstr "Ссылка (для кнопки обязательна)"
+
+#: src/layout-ui.jsx:4
+msgid "Link URL"
+msgstr "Адрес ссылки"
+
+#: src/app.jsx:8
+msgid "List unavailable. Refresh the available options."
+msgstr "Список недоступен. Нажмите «Обновить списки»."
+
+#: src/app.jsx:13
+msgid "Loading fields…"
+msgstr "Загружаю поля…"
+
+#: src/app.jsx:6
+msgid "Loading options…"
+msgstr "Загрузка справочника…"
+
+#: src/app.jsx:15 mail-studio.php:28
+msgid "Loading…"
+msgstr "Загрузка…"
+
+#: src/app.jsx:9 src/app.jsx:15
+msgid "Log and diagnostics"
+msgstr "Журнал и диагностика"
+
+#: mail-studio.php:145
+msgid "Loops are not allowed."
+msgstr "Циклы запрещены."
+
+#: src/app.jsx:4 mail-studio.php:147 mail-studio.php:155
+msgid "Manual campaign"
+msgstr "Ручная рассылка"
+
+#: src/composer.jsx:9
+msgid "Media library unavailable. Paste an HTTPS image URL."
+msgstr "Медиатека недоступна. Вставьте HTTPS-адрес изображения."
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Minutes"
+msgstr "Минут"
+
+#: src/app.jsx:11
+msgid "Minutes between emails "
+msgstr "Интервал между письмами, минут "
+
+#: src/composer.jsx:17 src/templates.jsx:9
+msgid "My templates"
+msgstr "Мои шаблоны"
+
+#: src/layout-ui.jsx:3 src/surface.jsx:5 src/surface.jsx:6 src/surface.jsx:7
+#: src/composer.jsx:6 src/composer.jsx:8 src/composer.jsx:13
+#: src/composer.jsx:17 src/composer.jsx:20 src/app.jsx:4 src/app.jsx:7
+#: src/app.jsx:8 src/app.jsx:9 src/app.jsx:11 src/app.jsx:12 src/app.jsx:13
+#: src/app.jsx:15 src/layout.mjs:6 src/layout.mjs:7 mail-studio.php:3
+msgid "Name"
+msgstr "Имя"
+
+#: src/app.jsx:15
+msgid "New workflow"
+msgstr "Новая воронка"
+
+#: src/app.jsx:11
+msgid "Next delivery no earlier than: "
+msgstr "Следующая отправка не раньше: "
+
+#: src/app.jsx:9
+msgid "Next job:"
+msgstr "Ближайшее задание:"
+
+#: src/app.jsx:9
+msgid "Next scheduled run:"
+msgstr "Следующий по расписанию:"
+
+#: src/composer.jsx:15 src/app.jsx:3 src/app.jsx:5 src/app.jsx:7 src/app.jsx:8
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:13 src/app.jsx:15 src/layout.mjs:6
+#: mail-studio.php:129 mail-studio.php:132
+msgid "No"
+msgstr "Нет"
+
+#: src/app.jsx:13
+msgid "No CF7 tags found. Check that the form has named fields."
+msgstr "Теги CF7 не найдены. Проверь, что в форме есть именованные поля."
+
+#: src/app.jsx:11
+msgid "No campaigns yet."
+msgstr "Пока нет рассылок."
+
+#: src/app.jsx:9
+msgid ""
+"No events yet. Enable the workflow, then change the status of a test order."
+msgstr ""
+"Пока нет событий. Измените статус тестового заказа после включения воронки."
+
+#: src/app.jsx:8
+msgid "No matches."
+msgstr "Совпадений нет."
+
+#: src/app.jsx:8
+msgid "No options available."
+msgstr "Нет доступных вариантов."
+
+#: src/app.jsx:8
+msgid ""
+"No published forms. Create a form in Contact Form 7 and refresh the list."
+msgstr ""
+"Нет опубликованных форм. Создайте форму в Contact Form 7 и обновите список."
+
+#: src/app.jsx:9
+msgid "Not yet"
+msgstr "ещё не было"
+
+#: src/composer.jsx:20 src/app.jsx:15
+msgid "Open"
+msgstr "Открыть"
+
+#: src/composer.jsx:20
+msgid "Open email builder"
+msgstr "Открыть конструктор письма"
+
+#: src/app.jsx:9
+msgid "Order #"
+msgstr "Заказ #"
+
+#: src/app.jsx:9
+msgid "Order / run"
+msgstr "Заказ / запуск"
+
+#: src/composer.jsx:6 src/app.jsx:4
+msgid "Order number"
+msgstr "Номер заказа"
+
+#: src/app.jsx:4
+msgid "Order placed"
+msgstr "Оформлен заказ"
+
+#: src/app.jsx:4 src/app.jsx:7 src/app.jsx:15
+msgid "Order status"
+msgstr "Статус заказа"
+
+#: src/app.jsx:4 src/app.jsx:7 src/app.jsx:15
+msgid "Order status changed"
+msgstr "Изменился статус заказа"
+
+#: src/composer.jsx:6 src/app.jsx:4
+msgid "Order total"
+msgstr "Сумма заказа"
+
+#: src/surface.jsx:7
+msgid "Padding: "
+msgstr "Отступ "
+
+#: src/composer.jsx:17
+msgid "Page background"
+msgstr "Цвет страницы"
+
+#: src/app.jsx:11
+msgid ""
+"Paste addresses or upload a text file. Separate addresses with line breaks, "
+"commas, or semicolons. Duplicates are removed. Only email subscribers who "
+"have given consent."
+msgstr ""
+"Вставьте адреса или загрузите текстовый файл: по одному адресу на строку, "
+"через запятую или точку с запятой. Дубли удаляются. Отправляйте только "
+"подписчикам с согласием."
+
+#: src/composer.jsx:9 src/composer.jsx:17
+msgid "Paste an HTTPS image URL."
+msgstr "Вставьте HTTPS-адрес фотографии."
+
+#: src/app.jsx:11 src/app.jsx:15 mail-studio.php:155
+msgid "Pause"
+msgstr "Пауза"
+
+#: mail-studio.php:155
+msgid "Pause the workflow first."
+msgstr "Сначала поставьте на паузу."
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Paused"
+msgstr "На паузе"
+
+#: mail-studio.php:116
+msgid "Per-user run limit reached: "
+msgstr "Лимит запусков на пользователя достигнут: "
+
+#: src/composer.jsx:17
+msgid "Phone"
+msgstr "Телефон"
+
+#: src/composer.jsx:17
+msgid "Preheader"
+msgstr "Прехедер"
+
+#: src/app.jsx:9
+msgid "Process due jobs for this workflow? This may send real emails."
+msgstr ""
+"Обработать созревшие задания этой воронки? Это может отправить настоящие "
+"письма."
+
+#: src/app.jsx:9
+msgid "Process due jobs now"
+msgstr "Обработать готовые сейчас"
+
+#: mail-studio.php:136
+msgid "Processing interrupted — check delivery"
+msgstr "Обработка прервана — проверьте отправку"
+
+#: mail-studio.php:136
+msgid "Processing: "
+msgstr "Обработка: "
+
+#: mail-studio.php:152
+msgid "Provide a valid email and event_id (up to 200 characters)."
+msgstr "Нужны корректный email и event_id (до 200 символов)."
+
+#: mail-studio.php:155
+msgid "Provide email and event_id."
+msgstr "Нужны email и event_id."
+
+#: src/app.jsx:15
+msgid "Queue / refresh"
+msgstr "Очередь / обновить"
+
+#: src/app.jsx:15
+msgid "Queue is empty"
+msgstr "Очередь пуста"
+
+#: src/app.jsx:15
+msgid "Queue this many addresses: "
+msgstr "Поставить в очередь сценария адресов: "
+
+#: src/app.jsx:15 mail-studio.php:124
+msgid "Queued"
+msgstr "В очереди"
+
+#: src/app.jsx:15
+msgid "Queued: "
+msgstr "Добавлено в очередь: "
+
+#: src/app.jsx:9
+msgid "Ready to process:"
+msgstr "Готовы к обработке:"
+
+#: src/composer.jsx:19
+msgid "Recipient address"
+msgstr "Адрес получателя"
+
+#: mail-studio.php:151
+msgid "Recipient list is empty."
+msgstr "Список получателей пуст."
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Recipients and delivery"
+msgstr "Получатели и запуск"
+
+#: src/app.jsx:15
+msgid "Refresh forms"
+msgstr "Обновить формы"
+
+#: src/app.jsx:15
+msgid "Refresh roles"
+msgstr "Обновить роли"
+
+#: src/app.jsx:15
+msgid "Refresh statuses"
+msgstr "Обновить статусы"
+
+#: src/app.jsx:12
+msgid ""
+"Repeated requests with the same event_id and email are ignored. Use a new "
+"event_id for each submission."
+msgstr ""
+"Одинаковые event_id и email не запускаются повторно. Для новой заявки "
+"используйте новый event_id."
+
+#: src/composer.jsx:16
+msgid "Replace the current blocks in the editor?"
+msgstr "Заменить текущие блоки в редакторе?"
+
+#: src/composer.jsx:17
+msgid "Replace the current draft?"
+msgstr "Заменить текущий черновик?"
+
+#: src/composer.jsx:17
+msgid ""
+"Replace this block’s HTML with the new layout? You can restore the original "
+"HTML later."
+msgstr ""
+"Применить новый макет вместо текущего HTML этого блока? Исходный HTML будет "
+"доступен для восстановления."
+
+#: src/app.jsx:5
+msgid "Request failed"
+msgstr "Ошибка запроса"
+
+#: src/composer.jsx:20
+msgid "Restore original email"
+msgstr "Восстановить прежнее письмо"
+
+#: src/composer.jsx:20
+msgid "Restore the email from before you used the builder?"
+msgstr "Восстановить письмо, которое было до конструктора?"
+
+#: src/app.jsx:11
+msgid "Resume"
+msgstr "Продолжить"
+
+#: src/surface.jsx:5 src/composer.jsx:10 src/composer.jsx:17 src/app.jsx:7
+msgid "Right"
+msgstr "Справа"
+
+#: src/composer.jsx:6
+msgid "Role"
+msgstr "Роль"
+
+#: src/composer.jsx:17
+msgid "Row settings"
+msgstr "Настройки строки"
+
+#: mail-studio.php:152
+msgid "Run blocked by a site filter."
+msgstr "Запуск отклонён фильтром сайта."
+
+#: mail-studio.php:92
+msgid "Run blocked by the msf_allow_enrollment filter"
+msgstr "Запуск запрещён фильтром msf_allow_enrollment"
+
+#: mail-studio.php:115
+msgid "Run history is corrupt. Run blocked."
+msgstr "Повреждена история запусков; запуск запрещён"
+
+#: src/app.jsx:15
+msgid "Run limit per user"
+msgstr "Лимит запусков на пользователя"
+
+#: mail-studio.php:124
+msgid "Run queued"
+msgstr "Запуск в очереди"
+
+#: src/app.jsx:11 src/app.jsx:15
+msgid "Running"
+msgstr "Работает"
+
+#: src/app.jsx:7 src/app.jsx:15
+msgid ""
+"Runs only at checkout. For later changes, choose “Order status changed”."
+msgstr ""
+"Только при оформлении. Чтобы реагировать на последующие изменения, выберите "
+"«Изменился статус заказа»."
+
+#: src/app.jsx:11 src/app.jsx:15 mail-studio.php:147
+msgid "Save and enable"
+msgstr "Сохранить и включить"
+
+#: src/app.jsx:11
+msgid "Save and enable the workflow first. "
+msgstr "Сначала сохраните и включите воронку. "
+
+#: mail-studio.php:147
+msgid "Save and enable the workflow."
+msgstr "Сохраните и включите воронку."
+
+#: src/app.jsx:15
+msgid "Save and pause"
+msgstr "Сохранить на паузе"
+
+#: src/composer.jsx:17
+msgid "Save as template"
+msgstr "Сохранить как шаблон"
+
+#: src/app.jsx:12 mail-studio.php:155
+msgid "Save the workflow first."
+msgstr "Сначала сохраните воронку."
+
+#: src/app.jsx:14
+msgid "Saved and enabled."
+msgstr "Сохранено и включено."
+
+#: src/app.jsx:14
+msgid "Saved and paused."
+msgstr "Сохранено на паузе."
+
+#: src/composer.jsx:17
+msgid "Saved to My templates."
+msgstr "Сохранено в «Мои шаблоны»."
+
+#: src/app.jsx:8
+msgid "Search: "
+msgstr "Поиск: "
+
+#: src/app.jsx:12
+msgid "Secret key — copy it now"
+msgstr "Секретный ключ — скопируйте сейчас"
+
+#: src/layout-ui.jsx:4 src/composer.jsx:17
+msgid "Section"
+msgstr "Секция"
+
+#: src/composer.jsx:17
+msgid "Section background"
+msgstr "Фон секции"
+
+#: src/layout-ui.jsx:4
+msgid "Section element"
+msgstr "Элемент секции"
+
+#: src/composer.jsx:8 src/composer.jsx:9 src/composer.jsx:13
+#: src/composer.jsx:18 src/app.jsx:4 src/app.jsx:13 src/app.jsx:15
+#: src/app.jsx:16 src/layout.mjs:7 mail-studio.php:147 mail-studio.php:152
+#: mail-studio.php:155
+msgid "Select"
+msgstr "Выбрать"
+
+#: src/app.jsx:15
+msgid "Select a block on the canvas."
+msgstr "Выберите блок на холсте."
+
+#: src/composer.jsx:9
+msgid "Select an image"
+msgstr "Выберите изображение"
+
+#: mail-studio.php:152
+msgid "Select the Incoming webhook trigger."
+msgstr "Выберите старт «Входящий вебхук»."
+
+#: mail-studio.php:147 mail-studio.php:155
+msgid "Select the Manual campaign trigger."
+msgstr "Выберите старт «Ручная рассылка»."
+
+#: src/app.jsx:4
+msgid "Selected form unavailable"
+msgstr "Выбранная форма недоступна"
+
+#: src/app.jsx:4
+msgid "Selected role unavailable"
+msgstr "Выбранная роль недоступна"
+
+#: src/app.jsx:4
+msgid "Selected status unavailable"
+msgstr "Выбранный статус недоступен"
+
+#: src/app.jsx:12
+msgid ""
+"Send a POST request to this workflow URL with email, name, and a unique "
+"event_id. Pass the key in the X-MSF-Token header."
+msgstr ""
+"Внешний сервис отправляет POST на адрес этой воронки с email, name и "
+"уникальным event_id. Передавайте ключ в заголовке X-MSF-Token."
+
+#: src/composer.jsx:17 src/composer.jsx:19
+msgid "Send test"
+msgstr "Отправить тест"
+
+#: src/composer.jsx:17 src/letter.mjs:24
+msgid "Settings"
+msgstr "Настройки"
+
+#: src/app.jsx:9
+msgid ""
+"Site events and workflow steps, newest first. Refreshes every 6 seconds."
+msgstr ""
+"События сайта и шаги этой воронки, новые сверху. Обновление каждые 6 секунд."
+
+#: mail-studio.php:92
+msgid "Skipped: expected "
+msgstr "Пропуск: ожидается "
+
+#: src/letter.mjs:3
+msgid "Spacer"
+msgstr "Отступ"
+
+#: src/surface.jsx:7 src/composer.jsx:8 src/app.jsx:4 mail-studio.php:121
+#: mail-studio.php:143 mail-studio.php:145
+msgid "Start"
+msgstr "Старт"
+
+#: src/composer.jsx:6
+msgid "Status"
+msgstr "Статус"
+
+#: src/composer.jsx:17 src/composer.jsx:20
+msgid "Subject"
+msgstr "Тема"
+
+#: src/app.jsx:11
+msgid "TXT / CSV file (addresses only) "
+msgstr "Файл TXT / CSV (только адреса) "
+
+#: src/composer.jsx:17
+msgid "Template section"
+msgstr "Секция шаблона"
+
+#: src/composer.jsx:17
+msgid "Test email address"
+msgstr "Адрес для теста"
+
+#: src/layout-ui.jsx:4 src/surface.jsx:6 src/composer.jsx:8
+#: src/composer.jsx:10 src/composer.jsx:17 src/letter.mjs:3 mail-studio.php:13
+msgid "Text"
+msgstr "Текст"
+
+#: mail-studio.php:145
+msgid "The canvas contains disconnected blocks."
+msgstr "На холсте есть несоединённые блоки."
+
+#: src/app.jsx:12
+msgid ""
+"The key will not be shown after you close the editor. If you replace it, "
+"update the external service."
+msgstr ""
+"После закрытия редактора ключ не показывается. При замене обновите его во "
+"внешнем сервисе."
+
+#: mail-studio.php:150 mail-studio.php:155
+msgid "The list contains an invalid email address."
+msgstr "В списке есть некорректный email-адрес."
+
+#: src/app.jsx:9
+msgid "The msf_tick event is not scheduled. "
+msgstr "Событие msf_tick не запланировано. "
+
+#: mail-studio.php:143
+msgid "The plugin required for this event is inactive."
+msgstr "Плагин выбранного события не активен."
+
+#: mail-studio.php:143
+msgid "The run limit must be an integer between 0 and 100000."
+msgstr "Лимит запусков должен быть целым числом от 0 до 100000."
+
+#: src/app.jsx:9
+msgid "The scheduler is late. Check cron on your server. "
+msgstr "Планировщик опаздывает. Проверьте cron на хостинге. "
+
+#: mail-studio.php:143
+msgid "The selected value is no longer available. Update the Start block."
+msgstr "Выбранное значение больше недоступно. Измените выбор в блоке «Старт»."
+
+#: src/app.jsx:9
+msgid ""
+"This does not bypass delays. Times use your browser’s time zone; delay "
+"deadlines in the log use the site’s time zone."
+msgstr ""
+"Кнопка не обходит задержку. Время показано в часовом поясе браузера; срок в "
+"записи задержки — в поясе сайта."
+
+#: src/app.jsx:15
+msgid "This workflow will run only for addresses you select and confirm."
+msgstr ""
+"Сценарий запустится только для адресов, которые вы выберете и подтвердите."
+
+#: src/composer.jsx:17
+msgid "Three columns"
+msgstr "Три колонки"
+
+#: src/app.jsx:9 mail-studio.php:135
+msgid "Time"
+msgstr "Время"
+
+#: src/app.jsx:15
+msgid "Title"
+msgstr "Название"
+
+#: src/composer.jsx:17
+msgid "Top"
+msgstr "Сверху"
+
+#: src/app.jsx:11
+msgid "Total: "
+msgstr "Всего: "
+
+#: mail-studio.php:92
+msgid "Trigger matched: "
+msgstr "Старт совпал: "
+
+#: mail-studio.php:133
+msgid "Try again later."
+msgstr "Повторите позже."
+
+#: src/letter.mjs:3
+msgid "Two columns"
+msgstr "Две колонки"
+
+#: src/app.jsx:11
+msgid "Unique addresses: "
+msgstr "Уникальных адресов: "
+
+#: mail-studio.php:151
+msgid "Unknown action."
+msgstr "Неизвестное действие."
+
+#: mail-studio.php:136
+msgid "Unknown workflow block"
+msgstr "Неизвестный блок сценария"
+
+#: src/app.jsx:15
+msgid "Unlimited"
+msgstr "Без ограничений"
+
+#: src/composer.jsx:6 src/letter.mjs:6 mail-studio.php:136 mail-studio.php:137
+msgid "Unsubscribe"
+msgstr "Отписка"
+
+#: src/letter.mjs:6
+msgid "Unsubscribe from emails"
+msgstr "Отписаться от рассылки"
+
+#: mail-studio.php:137
+msgid "Unsubscribe from this list"
+msgstr "Отписаться"
+
+#: src/app.jsx:15
+msgid "Until date"
+msgstr "До даты"
+
+#: mail-studio.php:86 mail-studio.php:155
+msgid "Untitled"
+msgstr "Без названия"
+
+#: src/app.jsx:15
+msgid "Updated: "
+msgstr "Обновлено: "
+
+#: src/letter.mjs:25
+msgid "Use an HTTPS URL for the background."
+msgstr "Для фона нужен HTTPS-адрес."
+
+#: src/app.jsx:13
+msgid "Use in condition"
+msgstr "Использовать в условии"
+
+#: src/app.jsx:13
+msgid ""
+"Use these values in emails and outgoing webhooks. Fields are available only "
+"for this submission; no user metadata is created."
+msgstr ""
+"Значения доступны в письмах и исходящих вебхуках. Плагин использует поля "
+"этой формы только в контексте конкретной отправки; user meta не создаётся."
+
+#: src/app.jsx:4
+msgid "User ID"
+msgstr "ID пользователя"
+
+#: src/app.jsx:4
+msgid "User registered"
+msgstr "Регистрация на сайте"
+
+#: src/app.jsx:4
+msgid "User role"
+msgstr "Роль пользователя"
+
+#: src/composer.jsx:14 src/app.jsx:14 src/app.jsx:15
+msgid "Value"
+msgstr "Значение"
+
+#: src/app.jsx:15 mail-studio.php:3 mail-studio.php:26 mail-studio.php:28
+msgid "Visual Mail Studio"
+msgstr "Почтовая студия"
+
+#: src/composer.jsx:20
+msgid "Visual layout · "
+msgstr "Визуальный макет · "
+
+#: src/app.jsx:9
+msgid "WP-Cron is disabled for page visits. Configure cron on your server. "
+msgstr "Автозапуск WP-Cron при посещениях отключён. Нужен cron хостинга. "
+
+#: src/app.jsx:15 mail-studio.php:124 mail-studio.php:137
+msgid "Wait"
+msgstr "Ждать"
+
+#: mail-studio.php:124 mail-studio.php:137
+msgid "Waiting"
+msgstr "Ожидание"
+
+#: mail-studio.php:137
+msgid "Waiting for the campaign interval"
+msgstr "Ожидание интервала рассылки"
+
+#: mail-studio.php:124
+msgid "Waiting until "
+msgstr "Ожидание до "
+
+#: src/app.jsx:4 mail-studio.php:140
+msgid "Webhook"
+msgstr "Вебхук"
+
+#: mail-studio.php:140
+msgid "Webhook failed: "
+msgstr "Сбой вебхука: "
+
+#: mail-studio.php:140
+msgid "Webhook: "
+msgstr "Вебхук: "
+
+#: src/app.jsx:4
+msgid "Welcome!"
+msgstr "Добро пожаловать!"
+
+#: src/app.jsx:15
+msgid "When should this workflow start?"
+msgstr "Когда запустить сценарий?"
+
+#: src/composer.jsx:10
+msgid "Width, px"
+msgstr "Ширина, px"
+
+#: mail-studio.php:152
+msgid "Workflow disabled."
+msgstr "Воронка выключена."
+
+#: mail-studio.php:143
+msgid "Workflow is corrupt or too large."
+msgstr "Повреждён или слишком велик сценарий."
+
+#: mail-studio.php:146 mail-studio.php:154
+msgid "Workflow not found."
+msgstr "Воронка не найдена."
+
+#: mail-studio.php:151
+msgid "Workflow paused."
+msgstr "Воронка на паузе."
+
+#: src/app.jsx:7
+msgid "Yes"
+msgstr "Да"
+
+#: mail-studio.php:133
+msgid "You have been unsubscribed."
+msgstr "Вы отписаны."
+
+#: src/composer.jsx:17
+msgid "Your headline"
+msgstr "Ваш заголовок"
+
+#: src/letter.mjs:5
+msgid "Your text"
+msgstr "Ваш текст"
+
+#: mail-studio.php:155
+msgid "[Test] "
+msgstr "[Тест] "
+
+#: src/app.jsx:11
+msgid "after cron runs"
+msgstr "после запуска cron"
+
+#: src/surface.jsx:7 src/composer.jsx:17 src/layout.mjs:7 src/layout.mjs:8
+#: src/letter.mjs:21
+msgid "bottom"
+msgstr "снизу"
+
+#: src/layout-ui.jsx:4 src/surface.jsx:7 src/composer.jsx:10
+#: src/composer.jsx:12 src/composer.jsx:17 src/layout.mjs:2 src/layout.mjs:7
+#: src/letter.mjs:5 src/letter.mjs:10 src/letter.mjs:12 src/letter.mjs:20
+#: src/letter.mjs:25
+msgid "cell"
+msgstr "ячейка"
+
+#: src/app.jsx:4 src/app.jsx:8 src/app.jsx:15 mail-studio.php:85
+#: mail-studio.php:86 mail-studio.php:88 mail-studio.php:143
+msgid "forms"
+msgstr "форм"
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17 src/layout.mjs:7
+#: src/layout.mjs:8 src/letter.mjs:5 src/letter.mjs:11 src/letter.mjs:16
+#: src/letter.mjs:21 src/letter.mjs:24
+msgid "left"
+msgstr "слева"
+
+#: src/composer.jsx:20 src/app.jsx:9 src/layout.mjs:7 src/letter.mjs:15
+#: src/letter.mjs:24 mail-studio.php:155
+msgid "none"
+msgstr "нет"
+
+#: mail-studio.php:125
+msgid "pre_wp_mail: a mail plugin intercepted delivery"
+msgstr "pre_wp_mail: отправка перехвачена почтовым плагином"
+
+#: src/surface.jsx:7 src/composer.jsx:10 src/composer.jsx:17 src/layout.mjs:7
+#: src/layout.mjs:8 src/letter.mjs:11 src/letter.mjs:21 src/letter.mjs:24
+msgid "right"
+msgstr "справа"
+
+#: src/app.jsx:4 src/app.jsx:15 mail-studio.php:29 mail-studio.php:85
+#: mail-studio.php:87 mail-studio.php:88 mail-studio.php:143
+msgid "roles"
+msgstr "ролей"
+
+#: src/app.jsx:9
+msgid "run #"
+msgstr "запуск #"
+
+#: src/app.jsx:9 src/templates.jsx:6 mail-studio.php:28 mail-studio.php:152
+msgid "site"
+msgstr "сайт"
+
+#: src/app.jsx:4 src/app.jsx:15 mail-studio.php:85 mail-studio.php:87
+#: mail-studio.php:88 mail-studio.php:143
+msgid "statuses"
+msgstr "статусов"
+
+#: src/layout-ui.jsx:3 src/surface.jsx:5 src/surface.jsx:7 src/composer.jsx:13
+#: src/composer.jsx:17 src/app.jsx:7 src/app.jsx:11 src/app.jsx:12
+#: src/app.jsx:15 src/layout.mjs:7 src/layout.mjs:8 src/letter.mjs:12
+#: src/letter.mjs:17 src/letter.mjs:21 mail-studio.php:51 mail-studio.php:93
+#: mail-studio.php:126 mail-studio.php:133 mail-studio.php:136
+msgid "top"
+msgstr "сверху"
+
+#: src/app.jsx:9 src/app.jsx:11 src/app.jsx:12 src/app.jsx:15
+#: mail-studio.php:136 mail-studio.php:147 mail-studio.php:155
+msgid "workflow"
+msgstr "воронка"
+
+#: src/composer.jsx:16 src/composer.jsx:19
+msgid "wp_mail accepted the test email. Check your inbox."
+msgstr "Тест принят wp_mail. Проверьте почту."
+
+#: mail-studio.php:155
+msgid "wp_mail did not accept the test email."
+msgstr "wp_mail не принял тестовое письмо."
+
+#: mail-studio.php:137
+msgid "wp_mail failed"
+msgstr "wp_mail: ошибка"
+
+#: mail-studio.php:125
+msgid "wp_mail() returned "
+msgstr "wp_mail() вернул "
+
+#: src/app.jsx:15
+msgid "← Workflows"
+msgstr "← Список"
+
+#: src/composer.jsx:17 src/app.jsx:15
+msgid "↶ Undo"
+msgstr "↶ Отменить"
+
+#: src/composer.jsx:17 src/app.jsx:15
+msgid "↷ Redo"
+msgstr "↷ Повторить"
+
+#: src/surface.jsx:7
+msgid "＋ Add block"
+msgstr "＋ Добавить блок"
+
+#: src/app.jsx:15
+msgid "＋ Create workflow"
+msgstr "＋ Создать воронку"
+
+#: src/surface.jsx:6
+msgid "＋ Image"
+msgstr "＋ Изображение"
+
+msgid "Create and start a campaign for %d recipient?"
+msgid_plural "Create and start a campaign for %d recipients?"
+msgstr[0] "Создать и запустить рассылку на %d адрес?"
+msgstr[1] "Создать и запустить рассылку на %d адреса?"
+msgstr[2] "Создать и запустить рассылку на %d адресов?"
+
+msgid "Visual layout · %d block"
+msgid_plural "Visual layout · %d blocks"
+msgstr[0] "Визуальный макет · %d блок"
+msgstr[1] "Визуальный макет · %d блока"
+msgstr[2] "Визуальный макет · %d блоков"
